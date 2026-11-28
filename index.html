@@ -81,6 +81,18 @@ body:before{opacity:.17;background-image:linear-gradient(#b7ff2810 1px,transpare
 .toast{border-color:#b7ff2877;background:#101a0e;box-shadow:0 0 24px #84cc1633,0 12px 40px #0009}
 @media(prefers-reduced-motion:no-preference){.product,.add,.cart-open,.checkout{transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}.cart-open:hover,.checkout:hover{filter:brightness(1.12);box-shadow:0 0 28px #a3e63588}.brand-mark{animation:neonPulse 3.4s ease-in-out infinite}@keyframes neonPulse{50%{box-shadow:0 0 30px #a3e635aa,0 0 55px #22c55e45}}}
 
+
+/* Limited-time discount ribbons on every product card */
+.product{overflow:hidden}
+.product:before{content:"۴۰٪ تخفیف سبد خرید";position:absolute;z-index:2;top:13px;left:13px;padding:6px 10px;border:1px solid #eaff8b;border-radius:999px;background:linear-gradient(110deg,#d4ff35,#8bdc16,#d4ff35);background-size:220% 100%;color:#101900;font-family:Estedad,sans-serif;font-size:10px;font-weight:900;letter-spacing:0;box-shadow:0 0 12px #a3e63599,0 0 28px #84cc164d;animation:discountGlow 2.4s ease-in-out infinite,discountShine 4s linear infinite}
+.product .tag{margin-top:4px}
+.product h3{padding-left:4px}
+@keyframes discountGlow{0%,100%{filter:brightness(1);box-shadow:0 0 10px #a3e63570,0 0 22px #84cc1630}50%{filter:brightness(1.22);box-shadow:0 0 18px #d9ff66,0 0 38px #84cc1680}}
+@keyframes discountShine{to{background-position:220% 0}}
+.coupon-box:after{content:"فقط تا پایان ۱۵ آذر ۱۴۰۵";display:block;margin-top:8px;color:#eaff9c;font-size:10px;font-weight:800;text-shadow:0 0 12px #a3e63588;animation:discountGlow 2.4s ease-in-out infinite}
+@media(max-width:560px){.product:before{top:10px;left:10px;padding:5px 8px;font-size:9px}.product h3{padding-left:0}}
+@media(prefers-reduced-motion:reduce){.product:before,.coupon-box:after{animation:none}}
+
 </style>
 </head>
 <body>
