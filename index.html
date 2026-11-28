@@ -20,13 +20,13 @@ main{width:min(1180px,calc(100% - 32px));margin:auto}.hero{position:relative;min
 .section{margin:44px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:18px}.section-head h2{margin:0;font-size:clamp(22px,3.5vw,32px);font-weight:900}.section-head p{margin:4px 0 0;color:var(--muted);font-size:12px}.section-kicker{color:var(--cyan);font-size:10px;letter-spacing:.18em;font-weight:900}
 .products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.product{position:relative;overflow:hidden;min-width:0;padding:20px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,#15243a,#0d1728);box-shadow:0 15px 40px #0003;transition:transform .25s,border-color .25s,box-shadow .25s}.product:hover{transform:translateY(-6px);border-color:#67e8f977;box-shadow:0 22px 50px #0005,0 0 30px #22d3ee12}.product:after{content:"";position:absolute;width:170px;height:170px;right:-90px;top:-110px;border-radius:50%;background:#38bdf833;filter:blur(30px);pointer-events:none}.product-art{height:105px;display:grid;place-items:center;margin-bottom:15px;border:1px solid #67e8f922;border-radius:17px;background:radial-gradient(circle,#164e6370,transparent 70%),#ffffff06;font-size:53px;color:var(--cyan);text-shadow:0 0 26px currentColor}.product h3{position:relative;margin:9px 0 7px;font-size:18px;font-weight:900}.product p{min-height:48px;margin:0;color:var(--muted);font-size:12px;line-height:2}.tag{display:inline-flex;padding:5px 9px;border:1px solid #67e8f933;border-radius:30px;background:#0e749022;color:#a5f3fc;font-size:10px;font-weight:800}.price-row{display:flex;align-items:baseline;gap:6px;margin:17px 0 13px}.price{font-size:24px;font-weight:900;color:#fff}.price small{font-size:11px;color:var(--muted);font-weight:600}.add{width:100%;padding:12px;border:1px solid #67e8f955;border-radius:14px;color:#061321;background:linear-gradient(110deg,#67e8f9,#60a5fa);font-weight:900;box-shadow:0 8px 22px #0ea5e933;transition:.2s}.add:hover{transform:translateY(-2px);filter:brightness(1.1)}
 .vip-products{grid-template-columns:repeat(3,minmax(0,1fr))}.vip-products .product-art{color:#c4b5fd;background:radial-gradient(circle,#7c3aed55,transparent 70%),#ffffff06;border-color:#a78bfa33}.vip-products .tag{color:#ddd6fe;border-color:#a78bfa44;background:#7c3aed20}.vip-products .add{background:linear-gradient(110deg,#a78bfa,#67e8f9)}
-.ticket-products{grid-template-columns:repeat(2,minmax(0,1fr))}.ticket-card{border-color:#f5d16d55;background:radial-gradient(circle at 80% 0%,#facc1525,transparent 45%),linear-gradient(145deg,#332710,#151a29 70%)}.ticket-card:after{background:#facc1555}.ticket-card .product-art{color:var(--gold2);border-color:#facc1555;background:radial-gradient(circle,#a1620745,transparent 70%),#ffffff06;text-shadow:0 0 28px #facc15}.ticket-card .tag{color:#ffecad;border-color:#facc1555;background:#a162072c}.ticket-card .add{color:#2a1a04;background:linear-gradient(110deg,#fde68a,#d97706);border-color:#fde68a}.ticket-date{margin:10px 0 0;padding:9px 11px;border-radius:12px;background:#0003;color:#ffe9a8;font-size:11px;line-height:1.9}.ticket-countdown{display:block;margin-top:4px;color:#fff4c7;font-weight:900}
+.ticket-card .product-art{color:var(--gold2);border-color:#facc1555;background:radial-gradient(circle,#a1620745,transparent 70%),#ffffff06;text-shadow:0 0 28px #facc15}.ticket-card .tag{color:#ffecad;border-color:#facc1555;background:#a162072c}.ticket-card .add{color:#2a1a04;background:linear-gradient(110deg,#fde68a,#d97706);border-color:#fde68a}
 .footer{margin:55px 0 25px;padding:20px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:11px;line-height:2}
 .cart-backdrop{position:fixed;inset:0;z-index:20;background:#020617aa;opacity:0;visibility:hidden;transition:.28s}.cart-backdrop.show{opacity:1;visibility:visible}.cart-drawer{position:fixed;z-index:21;top:0;right:0;width:min(460px,100%);height:100dvh;padding:22px;display:flex;flex-direction:column;gap:15px;background:linear-gradient(160deg,#14243a,#0a1020 65%);border-left:1px solid #67e8f944;box-shadow:-30px 0 90px #0009;transform:translateX(105%);transition:transform .38s cubic-bezier(.2,.85,.2,1)}.cart-drawer.show{transform:translateX(0)}.cart-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--line)}.cart-head h2{margin:0;font-size:23px}.close{width:39px;height:39px;border:1px solid var(--line);border-radius:12px;color:#fff;background:#ffffff0b;font-size:22px}.cart-items{flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:4px 2px}.cart-empty{display:grid;place-items:center;min-height:180px;color:var(--muted);text-align:center;border:1px dashed #ffffff22;border-radius:18px}.cart-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:13px;border:1px solid var(--line);border-radius:16px;background:#ffffff08}.cart-row b{display:block;font-size:13px}.cart-row small{color:var(--muted);font-size:11px}.qty{display:flex;align-items:center;gap:8px}.qty button{width:29px;height:29px;border:1px solid #67e8f944;border-radius:9px;color:#fff;background:#0e749033;font-size:18px}.qty span{min-width:18px;text-align:center;font-size:12px}.cart-bottom{border-top:1px solid var(--line);padding-top:14px}.total-line{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.total-line strong{font-size:23px;color:#fff}.field{margin:10px 0}.field label{display:block;margin-bottom:7px;color:#d8e6f7;font-size:12px;font-weight:800}.field input{width:100%;padding:12px 13px;border:1px solid #ffffff25;border-radius:13px;outline:none;background:#070f1e;color:#fff}.field input:focus{border-color:#67e8f9;box-shadow:0 0 0 3px #22d3ee20}.checkout{width:100%;padding:14px;border:0;border-radius:15px;color:#071321;background:linear-gradient(100deg,#86efac,#67e8f9);font-weight:900}.checkout:disabled{opacity:.4;cursor:not-allowed}.limit{margin-top:8px;color:var(--muted);font-size:10px;text-align:center}.limitbar{height:5px;margin-top:7px;border-radius:10px;background:#ffffff12;overflow:hidden}.limitbar i{display:block;width:0;height:100%;background:linear-gradient(90deg,#67e8f9,#86efac);transition:width .2s}
 .toast{position:fixed;z-index:50;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;padding:12px 18px;border:1px solid #67e8f966;border-radius:14px;background:#101f34;color:#fff;box-shadow:0 12px 40px #0008;font-size:12px;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
 @keyframes orbit{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-10px) rotate(8deg)}}
 @media(max-width:850px){.products,.vip-products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:290px}}
-@media(max-width:560px){.topbar{width:calc(100% - 20px);padding:9px 10px}.brand-mark{width:36px;height:36px}.top-actions .ghost{display:none}main{width:calc(100% - 20px)}.hero{margin-top:15px;padding:26px 20px;border-radius:23px}.hero h1{font-size:37px}.hero:after{font-size:48px;left:8%;bottom:9%}.products,.vip-products,.ticket-products{grid-template-columns:1fr}.product{padding:17px}.product-art{height:85px}.section{margin:32px 0}.section-head{align-items:start;flex-direction:column}.cart-drawer{padding:16px}.notice{font-size:11px}}
+@media(max-width:560px){.topbar{width:calc(100% - 20px);padding:9px 10px}.brand-mark{width:36px;height:36px}.top-actions .ghost{display:none}main{width:calc(100% - 20px)}.hero{margin-top:15px;padding:26px 20px;border-radius:23px}.hero h1{font-size:37px}.hero:after{font-size:48px;left:8%;bottom:9%}.products,.vip-products,.product{padding:17px}.product-art{height:85px}.section{margin:32px 0}.section-head{align-items:start;flex-direction:column}.cart-drawer{padding:16px}.notice{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -39,7 +39,7 @@ main{width:min(1180px,calc(100% - 32px));margin:auto}.hero{position:relative;min
  <section class="hero">
   <span class="eyebrow">✦ فروشگاه رسمی بیتو · نسخه 2.0</span>
   <h1>ویژه‌تر بازی کن؛<br><span>بیتو برای تو آماده است.</span></h1>
-  <p>بسته‌های سکه، اشتراک VIP و بلیط‌های طلایی را انتخاب کن. محصولات با قیمت‌های اصلی و در دسته‌بندی‌های جدا نمایش داده شده‌اند.</p>
+  <p>سکه و اشتراک VIP موردنیازت را انتخاب کن و سفارش را برای پشتیبانی بیتو بفرست.</p>
   <div class="hero-meta"><span>سبد خرید کشویی</span><span>ثبت سفارش با نام کاربری بیتو</span><span>ارسال به پشتیبانی روبیکا</span></div>
  </section>
  <div class="notice"><span>◈</span><div><strong>نکته مهم پس از خرید:</strong> پس از تأیید خرید، حتماً ۱۵ دقیقه صبر کن؛ سپس صفحهٔ بازی را رفرش کن و دوباره وارد اکانت بیتو شو تا خرید به حسابت شارژ شود.</div></div>
@@ -47,9 +47,9 @@ main{width:min(1180px,calc(100% - 32px));margin:auto}.hero{position:relative;min
  <section class="section" id="coins">
   <div class="section-head"><div><span class="section-kicker">01 · COINS</span><h2>بسته‌های سکه</h2><p>سکه‌های موردنیاز برای امکانات و قاب‌های داخل بازی</p></div></div>
   <div class="products">
-   <article class="product"><div class="product-art">◈</div><span class="tag">شروع</span><h3>بسته ۲۵ سکه</h3><p>برای شروع خریدهای کوچک و استفاده از امکانات بیتو.</p><div class="price-row"><strong class="price">۲۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('coins25')">افزودن به سبد خرید</button></article>
-   <article class="product"><div class="product-art">✧</div><span class="tag">پرفروش</span><h3>بسته ۱۰۰ سکه</h3><p>انتخاب متعادل برای خرید قاب‌ها و امکانات ویژه.</p><div class="price-row"><strong class="price">۵۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('coins100')">افزودن به سبد خرید</button></article>
-   <article class="product"><div class="product-art">✦</div><span class="tag">بسته بزرگ</span><h3>بسته ۵۰۰ سکه</h3><p>موجودی بیشتر برای خرید قاب‌های کمیاب و امکانات بیتو.</p><div class="price-row"><strong class="price">۸۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('coins500')">افزودن به سبد خرید</button></article>
+   <article class="product"><div class="product-art">◈</div><span class="tag">شروع</span><h3>۲۵ سکه</h3><p>برای شروع خریدهای کوچک و استفاده از امکانات بیتو.</p><div class="price-row"><strong class="price">۲۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('coins25')">افزودن به سبد خرید</button></article>
+   <article class="product"><div class="product-art">✧</div><span class="tag">پرفروش</span><h3>۱۰۰ سکه</h3><p>انتخاب متعادل برای خرید قاب‌ها و امکانات ویژه.</p><div class="price-row"><strong class="price">۵۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('coins100')">افزودن به سبد خرید</button></article>
+   <article class="product"><div class="product-art">✦</div><span class="tag">مقدار بیشتر</span><h3>۵۰۰ سکه</h3><p>موجودی بیشتر برای خرید قاب‌های کمیاب و امکانات بیتو.</p><div class="price-row"><strong class="price">۸۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('coins500')">افزودن به سبد خرید</button></article>
   </div>
  </section>
 
@@ -62,13 +62,6 @@ main{width:min(1180px,calc(100% - 32px));margin:auto}.hero{position:relative;min
   </div>
  </section>
 
- <section class="section" id="tickets">
-  <div class="section-head"><div><span class="section-kicker">03 · GOLDEN TICKETS</span><h2>بلیط‌های طلایی</h2><p>بلیط‌های ویژه در بخشی مستقل از بسته‌های سکه و VIP</p></div></div>
-  <div class="products ticket-products">
-   <article class="product ticket-card"><div class="product-art">🎫</div><span class="tag">GOLDEN PASS</span><h3>بلیط طلایی</h3><p>بلیط ویژهٔ بیتو با فعال‌سازی اختصاصی پس از ثبت سفارش.</p><div class="price-row"><strong class="price">۴۹٬۹۰۰</strong><small>تومان</small></div><div class="ticket-date">قیمت اصلی ثبت‌شده: ۴۹٬۹۰۰ تومان</div><button class="add" onclick="addToCart('golden')">افزودن بلیط به سبد</button></article>
-   <article class="product ticket-card"><div class="product-art">✦</div><span class="tag">SEASON 60 · FINAL DANCE</span><h3>بلیط طلایی فصل ۶۰ · رقص آخر</h3><p>بلیط ویژهٔ فصل ۶۰ با مهلت خرید محدود.</p><div class="price-row"><strong class="price">۵۲٬۹۰۰</strong><small>تومان</small></div><div class="ticket-date">مهلت خرید: ۱۴ روز از اولین بازدید این صفحه.<span class="ticket-countdown" id="seasonCountdown">در حال محاسبه مهلت…</span></div><button class="add" id="seasonTicketAdd" onclick="addToCart('season60')">افزودن بلیط به سبد</button></article>
-  </div>
- </section>
  <footer class="footer">BEYTO OFFICIAL STORE · نسخه 2.0<br>پس از ثبت سفارش، متن آماده را برای پشتیبانی روبیکا ارسال کن. قاب‌های پروفایل فقط از داخل بازی و با سکه خریداری می‌شوند.</footer>
 </main>
 
@@ -94,9 +87,7 @@ const PRODUCTS={
  coins500:{name:'بسته ۵۰۰ سکه',price:80000,kind:'سکه'},
  vip1:{name:'اشتراک VIP یک‌ماهه',price:45000,kind:'اشتراک'},
  vip3:{name:'اشتراک VIP سه‌ماهه',price:150000,kind:'اشتراک'},
- vip12:{name:'اشتراک VIP یک‌ساله',price:400000,kind:'اشتراک'},
- golden:{name:'بلیط طلایی',price:49900,kind:'بلیط طلایی'},
- season60:{name:'بلیط طلایی فصل ۶۰ · رقص آخر',price:52900,kind:'بلیط طلایی'}
+ vip12:{name:'اشتراک VIP یک‌ساله',price:400000,kind:'اشتراک'}
 };
 const MAX_TOTAL=1000000;
 let cart={};
@@ -114,22 +105,9 @@ function renderCart(){
  else root.innerHTML=entries.map(([id,q])=>{const p=PRODUCTS[id];return '<div class="cart-row"><div><b>'+p.name+'</b><small>'+fa(p.price)+' تومان × '+fa(q)+' · '+fa(p.price*q)+' تومان</small></div><div class="qty"><button onclick="changeQty(\''+id+'\',-1)">−</button><span>'+fa(q)+'</span><button onclick="changeQty(\''+id+'\',1)">+</button></div></div>'}).join('');
  const sum=total();document.getElementById('cartTotal').textContent=fa(sum)+' تومان';document.getElementById('limitText').textContent=fa(sum)+' از ۱٬۰۰۰٬۰۰۰ تومان';document.getElementById('limitBar').style.width=Math.min(100,sum/MAX_TOTAL*100)+'%';document.getElementById('checkoutBtn').disabled=!entries.length;
 }
-function getSeasonWindow(){
- const key='beyto_season60_first_seen_v1';let start=0;
- try{start=Number(localStorage.getItem(key)||0);if(!start){start=Date.now();localStorage.setItem(key,String(start))}}catch(e){start=Date.now()}
- const end=start+14*24*60*60*1000;return {start,end};
-}
-function renderSeasonCountdown(){
- const el=document.getElementById('seasonCountdown'),btn=document.getElementById('seasonTicketAdd');if(!el)return;
- const w=getSeasonWindow(),left=w.end-Date.now();
- if(left<=0){el.textContent='مهلت خرید این بلیط به پایان رسیده است.';if(btn){btn.disabled=true;btn.textContent='مهلت خرید تمام شد'}return}
- const days=Math.floor(left/86400000),hours=Math.floor(left%86400000/3600000),mins=Math.floor(left%3600000/60000);
- const start=new Date(w.start).toLocaleDateString('fa-IR'),end=new Date(w.end).toLocaleDateString('fa-IR');
- el.textContent='شروع مهلت: '+start+' · پایان مهلت: '+end+' · '+fa(days)+' روز و '+fa(hours)+' ساعت باقی‌مانده';
-}
 function orderText(orderId,user){
  const lines=Object.entries(cart).map(([id,q])=>'• '+PRODUCTS[id].name+' × '+fa(q)+' = '+fa(PRODUCTS[id].price*q)+' تومان');
- return 'سفارش فروشگاه اینترنتی بیتو | نسخه 2.0\nشماره سفارش: '+orderId+'\nنام کاربری بیتو: '+user+'\n\nمحصولات:\n'+lines.join('\n')+'\n\nمبلغ کل: '+fa(total())+' تومان\n\nلطفاً برای هماهنگی پرداخت و فعال‌سازی سفارش راهنمایی کنید. پس از تأیید خرید، ۱۵ دقیقه بعد صفحه بازی را رفرش و دوباره وارد حساب می‌شوم.';
+ return 'سفارش فروشگاه اینترنتی بیتو\nشماره سفارش: '+orderId+'\nنام کاربری بیتو: '+user+'\n\nمحصولات:\n'+lines.join('\n')+'\n\nمبلغ کل: '+fa(total())+' تومان\n\nلطفاً برای هماهنگی پرداخت و فعال‌سازی سفارش راهنمایی کنید. پس از تأیید خرید، ۱۵ دقیقه بعد صفحه بازی را رفرش و دوباره وارد حساب می‌شوم.';
 }
 async function checkout(){
  const user=document.getElementById('beytoUsername').value.trim().replace(/^@/,'');
@@ -143,6 +121,6 @@ async function checkout(){
  const url='https://rubika.ir/amirtbpedit';const win=window.open(url,'_blank');if(win)win.opener=null;else window.location.href=url;
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});
-renderCart();renderSeasonCountdown();setInterval(renderSeasonCountdown,60000);
+renderCart();
 </script>
 </body></html>
