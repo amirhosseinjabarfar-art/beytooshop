@@ -2,72 +2,147 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090615">
+<meta name="theme-color" content="#080d1b">
 <title>فروشگاه اینترنتی بیتو | BEYTO</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Estedad:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#090615;--panel:#15112a;--line:#ffffff1b;--text:#faf7ff;--muted:#bdb4d4;--purple:#a78bfa;--pink:#f472b6;--cyan:#67e8f9;--green:#86efac;--gold:#fcd34d}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;overflow-x:hidden;background:var(--bg);color:var(--text);font-family:Estedad,sans-serif}button,input{font:inherit}button{cursor:pointer;color:inherit}
-body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 12% 5%,#673ab755,transparent 38%),radial-gradient(ellipse at 90% 30%,#07598555,transparent 40%),radial-gradient(ellipse at 45% 100%,#83184333,transparent 42%)}
-.aurora{position:fixed;width:340px;height:340px;filter:blur(110px);opacity:.22;border-radius:50%;pointer-events:none;z-index:-1;animation:aurora 14s ease-in-out infinite alternate}.a{background:#8b5cf6;top:-180px;right:-90px}.b{background:#06b6d4;bottom:-180px;left:-100px;animation-delay:-5s}@keyframes aurora{to{transform:translate(55px,65px) scale(1.2)}}
-.wrap{width:min(1160px,calc(100% - 30px));margin:auto}.top{position:sticky;top:0;z-index:20;background:#090615d9;backdrop-filter:blur(22px);border-bottom:1px solid #ffffff14}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:11px;font-size:27px;font-weight:900}.logo{width:43px;height:43px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(140deg,#a78bfa,#ec4899 60%,#67e8f9);box-shadow:0 0 30px #a78bfa55}
-.btn{border:1px solid #ffffff16;border-radius:14px;padding:11px 16px;font-weight:800;background:linear-gradient(110deg,#7c3aed,#c026d3,#0891b2);background-size:220%;box-shadow:0 8px 28px #8b5cf633;transition:.22s}.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}.btn.alt{background:#ffffff0b;box-shadow:none}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:65px 0 35px}.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:8px 13px;border:1px solid #a78bfa55;border-radius:99px;background:#a78bfa12;color:#e9ddff;font-size:12px}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.2;margin:18px 0}.gradient{background:linear-gradient(100deg,#c4b5fd,#f0abfc,#67e8f9,#86efac);background-clip:text;color:transparent}.hero p{color:var(--muted);line-height:2.2;font-size:14px;max-width:560px}.hero-art{position:relative;min-height:300px;display:grid;place-items:center}.orbit{position:absolute;width:260px;height:260px;border:1px solid #c4b5fd44;border-radius:50%;box-shadow:0 0 75px #8b5cf622,inset 0 0 60px #06b6d422;animation:spin 24s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;inset:24px;border:1px dashed #67e8f955;border-radius:50%}.orbit:after{inset:55px;border-style:solid;border-color:#f0abfc55}@keyframes spin{to{transform:rotate(360deg)}}.hero-cube{position:relative;width:170px;height:170px;display:grid;place-items:center;border:1px solid #ffffff3b;border-radius:42px;background:linear-gradient(145deg,#ffffff20,#ffffff04);backdrop-filter:blur(20px);font-size:80px;box-shadow:0 25px 90px #0008,0 0 50px #8b5cf655;animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px) rotate(3deg)}}
-.section-title{display:flex;align-items:end;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:25px 0 18px}.section-title h2{margin:0;font-size:28px}.muted{color:var(--muted);font-size:13px;line-height:2}
-.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.product{position:relative;overflow:hidden;padding:21px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,#ffffff12,#ffffff04);backdrop-filter:blur(15px);box-shadow:0 18px 55px #0003;transition:.25s;animation:rise .55s both}.product:hover{transform:translateY(-6px);border-color:#a78bfa88;box-shadow:0 25px 65px #8b5cf622}.product.featured{border-color:#c4b5fd88;box-shadow:0 0 35px #8b5cf622}.product .ribbon{position:absolute;left:13px;top:13px;padding:5px 9px;border-radius:99px;background:#c026d333;border:1px solid #e879f966;font-size:10px}.product-art{height:110px;display:grid;place-items:center;margin-bottom:13px;border:1px solid #ffffff18;border-radius:19px;background:radial-gradient(circle at 50% 45%,#8b5cf633,transparent 68%),#ffffff05;font-size:48px;text-shadow:0 0 25px #a78bfa99}.product h3{margin:8px 0;font-size:19px}.product p{min-height:46px;margin:0;color:var(--muted);font-size:12px;line-height:2}.price{font-size:25px;font-weight:900;margin:13px 0}.price small{font-size:12px;color:var(--muted);font-weight:500}.product .btn{width:100%;margin-top:8px}.tag{display:inline-block;padding:5px 9px;border-radius:99px;border:1px solid #67e8f944;color:#a5f3fc;background:#06b6d414;font-size:10px}
-.shop-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start;margin:35px 0 55px}.cart{position:sticky;top:92px;padding:20px;border:1px solid #67e8f944;border-radius:24px;background:linear-gradient(145deg,#102b3aee,#15112aee);box-shadow:0 18px 55px #0005}.cart h2{margin:0 0 14px;font-size:21px}.cart-empty{padding:18px 5px;text-align:center;color:var(--muted);font-size:13px}.cart-row{display:grid;grid-template-columns:1fr auto;gap:8px;padding:12px 0;border-bottom:1px solid #ffffff12}.cart-row b{font-size:13px}.cart-row small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.qty{display:flex;align-items:center;gap:7px}.qty button{width:27px;height:27px;border:1px solid #ffffff25;border-radius:9px;background:#ffffff0c}.cart-total{display:flex;justify-content:space-between;align-items:center;margin:16px 0;font-weight:900}.cart-total strong{font-size:21px;color:var(--green)}.limit{height:7px;background:#ffffff12;border-radius:99px;overflow:hidden;margin:10px 0}.limit span{display:block;height:100%;width:0;background:linear-gradient(90deg,#67e8f9,#86efac);transition:width .25s}.checkout{width:100%}.checkout:disabled{opacity:.4;cursor:not-allowed;transform:none}.cart-note{font-size:10px;color:var(--muted);line-height:1.9;margin-top:10px}
-.overlay{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:15px;background:#03020bdc;backdrop-filter:blur(16px)}.overlay.show{display:flex;animation:fade .2s}.dialog{position:relative;width:min(520px,100%);max-height:90vh;overflow:auto;padding:25px;border:1px solid #86efac66;border-radius:25px;background:linear-gradient(145deg,#16243a,#100b20);box-shadow:0 25px 90px #000b,0 0 40px #22c55e22;animation:pop .4s cubic-bezier(.2,1.4,.3,1)}.dialog h2{margin:0 0 8px;font-size:25px}.dialog p{color:#d4d4e5;font-size:13px;line-height:2}.dialog textarea,.dialog input{width:100%;padding:12px;border:1px solid #ffffff25;border-radius:13px;background:#080b18;color:white;font:13px Estedad;direction:rtl}.dialog textarea{min-height:145px;resize:vertical}.dialog-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}.success-mark{width:58px;height:58px;display:grid;place-items:center;border-radius:19px;background:#22c55e22;color:#86efac;font-size:30px;margin-bottom:14px;box-shadow:0 0 25px #22c55e33}
-.toast{position:fixed;top:85px;left:50%;z-index:200;transform:translate(-50%,-15px);opacity:0;pointer-events:none;padding:12px 18px;border:1px solid #ffffff2b;border-radius:14px;background:#171129f5;box-shadow:0 15px 45px #0008;font-size:12px;transition:.25s;max-width:92vw}.toast.show{opacity:1;transform:translate(-50%,0)}
-footer{padding:24px 0 35px;border-top:1px solid #ffffff14;color:var(--muted);font-size:11px;line-height:2}.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.92)}to{opacity:1;transform:none}}
-@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:42px}.hero-art{min-height:230px}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.shop-layout{grid-template-columns:1fr}.cart{position:relative;top:auto;grid-row:1}}
-@media(max-width:560px){.wrap{width:calc(100% - 22px)}.nav{min-height:64px}.brand{font-size:22px}.hero h1{font-size:44px}.products{grid-template-columns:1fr}.product{padding:18px}.hero-art{min-height:205px}.orbit{width:205px;height:205px}.hero-cube{width:135px;height:135px;font-size:62px}.dialog{padding:20px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+:root{--bg:#080d1b;--panel:#111a2d;--panel2:#17243b;--line:#ffffff18;--text:#f7f8ff;--muted:#aebbd0;--cyan:#67e8f9;--blue:#60a5fa;--gold:#f7c95b;--gold2:#fff0ae;--green:#86efac;--purple:#b69cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 0%,#1a3d5b55,transparent 35%),radial-gradient(ellipse at 90% 18%,#49327435,transparent 34%),var(--bg);color:var(--text);font-family:Estedad,sans-serif;overflow-x:hidden}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.23;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,#000,transparent 80%);z-index:-1}
+.topbar{width:min(1180px,calc(100% - 32px));margin:18px auto 0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border:1px solid var(--line);border-radius:20px;background:#0d1729cc;backdrop-filter:blur(18px);position:relative;z-index:3}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900}.brand-mark{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#22d3ee,#2563eb);font-size:25px;box-shadow:0 0 25px #22d3ee55}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em}
+.top-actions{display:flex;align-items:center;gap:9px}.ghost,.cart-open{border:1px solid var(--line);border-radius:13px;padding:10px 14px;color:var(--text);background:#ffffff08;font-weight:800}.cart-open{background:linear-gradient(120deg,#0e7490,#2563eb);border:0;box-shadow:0 8px 24px #2563eb45}.cart-count{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 5px;border-radius:30px;background:#fff;color:#0b1424;font-size:11px;margin-right:6px}
+main{width:min(1180px,calc(100% - 32px));margin:auto}.hero{position:relative;min-height:320px;margin:30px 0 25px;padding:clamp(28px,6vw,62px);overflow:hidden;border:1px solid #67e8f933;border-radius:32px;background:radial-gradient(circle at 82% 25%,#0ea5e933,transparent 35%),linear-gradient(125deg,#122b43,#12152c 58%,#211735);box-shadow:0 25px 80px #0005}.hero:before{content:"";position:absolute;width:380px;height:380px;border:1px solid #67e8f92c;border-radius:50%;left:-80px;top:-210px;box-shadow:0 0 0 30px #67e8f908,0 0 0 65px #67e8f906;animation:orbit 28s linear infinite}.hero:after{content:"✦";position:absolute;left:13%;bottom:18%;font-size:75px;color:#fcd34d88;text-shadow:0 0 40px #fcd34d;animation:float 4s ease-in-out infinite}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;border:1px solid #67e8f944;border-radius:30px;background:#0e749022;color:#a5f3fc;font-size:12px;font-weight:800}.hero h1{position:relative;z-index:1;max-width:700px;margin:16px 0 8px;font-size:clamp(34px,6vw,66px);line-height:1.28;font-weight:900;letter-spacing:-1px}.hero h1 span{color:var(--cyan);text-shadow:0 0 32px #22d3ee55}.hero p{position:relative;z-index:1;max-width:650px;color:#c5d2e5;line-height:2.2;font-size:14px}.hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.hero-meta span{padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:#ffffff08;color:#dbeafe;font-size:12px}
+.notice{margin:20px 0;padding:16px 18px;border:1px solid #facc1545;border-radius:18px;background:linear-gradient(110deg,#713f121c,#facc1508);color:#ffedb0;line-height:2;font-size:13px;display:flex;gap:12px;align-items:flex-start}.notice strong{color:#fff1b9}
+.section{margin:44px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:18px}.section-head h2{margin:0;font-size:clamp(22px,3.5vw,32px);font-weight:900}.section-head p{margin:4px 0 0;color:var(--muted);font-size:12px}.section-kicker{color:var(--cyan);font-size:10px;letter-spacing:.18em;font-weight:900}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.product{position:relative;overflow:hidden;min-width:0;padding:20px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,#15243a,#0d1728);box-shadow:0 15px 40px #0003;transition:transform .25s,border-color .25s,box-shadow .25s}.product:hover{transform:translateY(-6px);border-color:#67e8f977;box-shadow:0 22px 50px #0005,0 0 30px #22d3ee12}.product:after{content:"";position:absolute;width:170px;height:170px;right:-90px;top:-110px;border-radius:50%;background:#38bdf833;filter:blur(30px);pointer-events:none}.product-art{height:105px;display:grid;place-items:center;margin-bottom:15px;border:1px solid #67e8f922;border-radius:17px;background:radial-gradient(circle,#164e6370,transparent 70%),#ffffff06;font-size:53px;color:var(--cyan);text-shadow:0 0 26px currentColor}.product h3{position:relative;margin:9px 0 7px;font-size:18px;font-weight:900}.product p{min-height:48px;margin:0;color:var(--muted);font-size:12px;line-height:2}.tag{display:inline-flex;padding:5px 9px;border:1px solid #67e8f933;border-radius:30px;background:#0e749022;color:#a5f3fc;font-size:10px;font-weight:800}.price-row{display:flex;align-items:baseline;gap:6px;margin:17px 0 13px}.price{font-size:24px;font-weight:900;color:#fff}.price small{font-size:11px;color:var(--muted);font-weight:600}.add{width:100%;padding:12px;border:1px solid #67e8f955;border-radius:14px;color:#061321;background:linear-gradient(110deg,#67e8f9,#60a5fa);font-weight:900;box-shadow:0 8px 22px #0ea5e933;transition:.2s}.add:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.vip-products{grid-template-columns:repeat(3,minmax(0,1fr))}.vip-products .product-art{color:#c4b5fd;background:radial-gradient(circle,#7c3aed55,transparent 70%),#ffffff06;border-color:#a78bfa33}.vip-products .tag{color:#ddd6fe;border-color:#a78bfa44;background:#7c3aed20}.vip-products .add{background:linear-gradient(110deg,#a78bfa,#67e8f9)}
+.ticket-products{grid-template-columns:repeat(2,minmax(0,1fr))}.ticket-card{border-color:#f5d16d55;background:radial-gradient(circle at 80% 0%,#facc1525,transparent 45%),linear-gradient(145deg,#332710,#151a29 70%)}.ticket-card:after{background:#facc1555}.ticket-card .product-art{color:var(--gold2);border-color:#facc1555;background:radial-gradient(circle,#a1620745,transparent 70%),#ffffff06;text-shadow:0 0 28px #facc15}.ticket-card .tag{color:#ffecad;border-color:#facc1555;background:#a162072c}.ticket-card .add{color:#2a1a04;background:linear-gradient(110deg,#fde68a,#d97706);border-color:#fde68a}.ticket-date{margin:10px 0 0;padding:9px 11px;border-radius:12px;background:#0003;color:#ffe9a8;font-size:11px;line-height:1.9}.ticket-countdown{display:block;margin-top:4px;color:#fff4c7;font-weight:900}
+.footer{margin:55px 0 25px;padding:20px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:11px;line-height:2}
+.cart-backdrop{position:fixed;inset:0;z-index:20;background:#020617aa;opacity:0;visibility:hidden;transition:.28s}.cart-backdrop.show{opacity:1;visibility:visible}.cart-drawer{position:fixed;z-index:21;top:0;right:0;width:min(460px,100%);height:100dvh;padding:22px;display:flex;flex-direction:column;gap:15px;background:linear-gradient(160deg,#14243a,#0a1020 65%);border-left:1px solid #67e8f944;box-shadow:-30px 0 90px #0009;transform:translateX(105%);transition:transform .38s cubic-bezier(.2,.85,.2,1)}.cart-drawer.show{transform:translateX(0)}.cart-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--line)}.cart-head h2{margin:0;font-size:23px}.close{width:39px;height:39px;border:1px solid var(--line);border-radius:12px;color:#fff;background:#ffffff0b;font-size:22px}.cart-items{flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:4px 2px}.cart-empty{display:grid;place-items:center;min-height:180px;color:var(--muted);text-align:center;border:1px dashed #ffffff22;border-radius:18px}.cart-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:13px;border:1px solid var(--line);border-radius:16px;background:#ffffff08}.cart-row b{display:block;font-size:13px}.cart-row small{color:var(--muted);font-size:11px}.qty{display:flex;align-items:center;gap:8px}.qty button{width:29px;height:29px;border:1px solid #67e8f944;border-radius:9px;color:#fff;background:#0e749033;font-size:18px}.qty span{min-width:18px;text-align:center;font-size:12px}.cart-bottom{border-top:1px solid var(--line);padding-top:14px}.total-line{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.total-line strong{font-size:23px;color:#fff}.field{margin:10px 0}.field label{display:block;margin-bottom:7px;color:#d8e6f7;font-size:12px;font-weight:800}.field input{width:100%;padding:12px 13px;border:1px solid #ffffff25;border-radius:13px;outline:none;background:#070f1e;color:#fff}.field input:focus{border-color:#67e8f9;box-shadow:0 0 0 3px #22d3ee20}.checkout{width:100%;padding:14px;border:0;border-radius:15px;color:#071321;background:linear-gradient(100deg,#86efac,#67e8f9);font-weight:900}.checkout:disabled{opacity:.4;cursor:not-allowed}.limit{margin-top:8px;color:var(--muted);font-size:10px;text-align:center}.limitbar{height:5px;margin-top:7px;border-radius:10px;background:#ffffff12;overflow:hidden}.limitbar i{display:block;width:0;height:100%;background:linear-gradient(90deg,#67e8f9,#86efac);transition:width .2s}
+.toast{position:fixed;z-index:50;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;padding:12px 18px;border:1px solid #67e8f966;border-radius:14px;background:#101f34;color:#fff;box-shadow:0 12px 40px #0008;font-size:12px;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-10px) rotate(8deg)}}
+@media(max-width:850px){.products,.vip-products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:290px}}
+@media(max-width:560px){.topbar{width:calc(100% - 20px);padding:9px 10px}.brand-mark{width:36px;height:36px}.top-actions .ghost{display:none}main{width:calc(100% - 20px)}.hero{margin-top:15px;padding:26px 20px;border-radius:23px}.hero h1{font-size:37px}.hero:after{font-size:48px;left:8%;bottom:9%}.products,.vip-products,.ticket-products{grid-template-columns:1fr}.product{padding:17px}.product-art{height:85px}.section{margin:32px 0}.section-head{align-items:start;flex-direction:column}.cart-drawer{padding:16px}.notice{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
-<div class="aurora a"></div><div class="aurora b"></div>
-<header class="top"><div class="wrap nav"><div class="brand"><span class="logo">ب</span><span>BEYTO <small style="font-size:11px;color:var(--muted);font-weight:500">STORE</small></span></div><a class="btn alt" href="./index.html">بازگشت به بیتو ↩</a></div></header>
-<main class="wrap">
-<section class="hero">
- <div><span class="eyebrow">✦ فروشگاه رسمی بیتو</span><h1>یک قدم تا دنیای <span class="gradient">ویژهٔ بیتو</span></h1><p>بسته‌های سکه و اشتراک‌های ویژه را انتخاب کن، آن‌ها را به سبد خرید اضافه کن و سفارش خودت را به‌سادگی ثبت کن.</p><span class="tag">سقف خرید هر سفارش: ۱٬۰۰۰٬۰۰۰ تومان</span></div>
- <div class="hero-art"><div class="orbit"></div><div class="hero-cube">ب</div></div>
-</section>
-<div class="section-title"><div><h2>محصولات فروشگاه</h2><div class="muted">محصول موردنظرت را انتخاب کن و به سبد خرید اضافه کن.</div></div><span class="eyebrow">۶ محصول قابل سفارش</span></div>
-<div class="shop-layout">
- <section class="products" id="products">
-  <article class="product"><div class="product-art">◈</div><span class="tag">شروع</span><h3>بسته ۲۵ سکه</h3><p>۲۵ سکه برای استفاده در امکانات و قاب‌های بیتو.</p><div class="price">۲۰٬۰۰۰ <small>تومان</small></div><button class="btn" onclick="addToCart('coins25')">افزودن به سبد</button></article>
-  <article class="product featured"><span class="ribbon">پرفروش</span><div class="product-art">✧</div><span class="tag">پیشنهادی</span><h3>بسته ۱۰۰ سکه</h3><p>۱۰۰ سکه برای دسترسی به قاب‌ها و امکانات داخل بازی.</p><div class="price">۵۰٬۰۰۰ <small>تومان</small></div><button class="btn" onclick="addToCart('coins100')">افزودن به سبد</button></article>
-  <article class="product"><div class="product-art">✦</div><span class="tag">ویژه</span><h3>بسته ۵۰۰ سکه</h3><p>۵۰۰ سکه برای خرید قاب‌های کمیاب و امکانات بیتو.</p><div class="price">۸۰٬۰۰۰ <small>تومان</small></div><button class="btn" onclick="addToCart('coins500')">افزودن به سبد</button></article>
-  <article class="product"><div class="product-art">♛</div><span class="tag">VIP پایه</span><h3>اشتراک VIP یک‌ماهه</h3><p>۳۰ روز دسترسی به قابلیت‌های ویژهٔ بیتو.</p><div class="price">۴۵٬۰۰۰ <small>تومان</small></div><button class="btn" onclick="addToCart('vip1')">افزودن به سبد</button></article>
-  <article class="product featured"><span class="ribbon">پیشنهاد ویژه</span><div class="product-art">♛</div><span class="tag">VIP حرفه‌ای</span><h3>اشتراک VIP سه‌ماهه</h3><p>۹۰ روز دسترسی به قابلیت‌های ویژهٔ بیتو.</p><div class="price">۱۵۰٬۰۰۰ <small>تومان</small></div><button class="btn" onclick="addToCart('vip3')">افزودن به سبد</button></article>
-  <article class="product"><div class="product-art">✺</div><span class="tag">VIP ویژه</span><h3>اشتراک VIP یک‌ساله</h3><p>۳۶۵ روز دسترسی به قابلیت‌های ویژهٔ بیتو.</p><div class="price">۴۰۰٬۰۰۰ <small>تومان</small></div><button class="btn" onclick="addToCart('vip12')">افزودن به سبد</button></article>
+<header class="topbar">
+ <a class="brand" href="./"><span class="brand-mark">ب</span><span>فروشگاه بیتو<small>BEYTO OFFICIAL STORE</small></span></a>
+ <div class="top-actions"><a class="ghost" href="https://amirhosseinjabarfar-art.github.io/sheersho/">بازگشت به بازی ↗</a><button class="cart-open" onclick="openCart()">سبد خرید <span class="cart-count" id="cartCount">۰</span></button></div>
+</header>
+<main>
+ <section class="hero">
+  <span class="eyebrow">✦ فروشگاه رسمی بیتو · نسخه 2.0</span>
+  <h1>ویژه‌تر بازی کن؛<br><span>بیتو برای تو آماده است.</span></h1>
+  <p>بسته‌های سکه، اشتراک VIP و بلیط‌های طلایی را انتخاب کن. محصولات با قیمت‌های اصلی و در دسته‌بندی‌های جدا نمایش داده شده‌اند.</p>
+  <div class="hero-meta"><span>سبد خرید کشویی</span><span>ثبت سفارش با نام کاربری بیتو</span><span>ارسال به پشتیبانی روبیکا</span></div>
  </section>
- <aside class="cart"><h2>سبد خرید <span id="cartCount" class="tag">۰</span></h2><div id="cartItems" class="cart-empty">هنوز محصولی انتخاب نکردی.</div><div class="limit"><span id="limitBar"></span></div><div class="cart-total"><span>مبلغ کل</span><strong id="cartTotal">۰ تومان</strong></div><div class="muted" id="limitText">از سقف یک میلیون تومان</div><button id="checkoutBtn" class="btn checkout" onclick="checkout()" disabled>ثبت سفارش و ادامه</button><div class="cart-note">ثبت سفارش به معنی پرداخت خودکار نیست؛ هماهنگی پرداخت و بررسی واریز از طریق روبیکا انجام می‌شود.</div></aside>
-</div>
+ <div class="notice"><span>◈</span><div><strong>نکته مهم پس از خرید:</strong> پس از تأیید خرید، حتماً ۱۵ دقیقه صبر کن؛ سپس صفحهٔ بازی را رفرش کن و دوباره وارد اکانت بیتو شو تا خرید به حسابت شارژ شود.</div></div>
+
+ <section class="section" id="coins">
+  <div class="section-head"><div><span class="section-kicker">01 · COINS</span><h2>بسته‌های سکه</h2><p>سکه‌های موردنیاز برای امکانات و قاب‌های داخل بازی</p></div></div>
+  <div class="products">
+   <article class="product"><div class="product-art">◈</div><span class="tag">شروع</span><h3>بسته ۲۵ سکه</h3><p>برای شروع خریدهای کوچک و استفاده از امکانات بیتو.</p><div class="price-row"><strong class="price">۲۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('coins25')">افزودن به سبد خرید</button></article>
+   <article class="product"><div class="product-art">✧</div><span class="tag">پرفروش</span><h3>بسته ۱۰۰ سکه</h3><p>انتخاب متعادل برای خرید قاب‌ها و امکانات ویژه.</p><div class="price-row"><strong class="price">۵۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('coins100')">افزودن به سبد خرید</button></article>
+   <article class="product"><div class="product-art">✦</div><span class="tag">بسته بزرگ</span><h3>بسته ۵۰۰ سکه</h3><p>موجودی بیشتر برای خرید قاب‌های کمیاب و امکانات بیتو.</p><div class="price-row"><strong class="price">۸۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('coins500')">افزودن به سبد خرید</button></article>
+  </div>
+ </section>
+
+ <section class="section" id="vip">
+  <div class="section-head"><div><span class="section-kicker">02 · VIP MEMBERSHIP</span><h2>اشتراک‌های VIP</h2><p>دسترسی به تجربه‌ها و قابلیت‌های ویژهٔ بیتو</p></div></div>
+  <div class="products vip-products">
+   <article class="product"><div class="product-art">♛</div><span class="tag">VIP پایه</span><h3>اشتراک VIP یک‌ماهه</h3><p>۳۰ روز دسترسی به قابلیت‌های ویژهٔ بیتو.</p><div class="price-row"><strong class="price">۴۵٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('vip1')">افزودن به سبد خرید</button></article>
+   <article class="product"><div class="product-art">♛</div><span class="tag">VIP حرفه‌ای</span><h3>اشتراک VIP سه‌ماهه</h3><p>۹۰ روز دسترسی ویژه با قیمت بستهٔ سه‌ماهه.</p><div class="price-row"><strong class="price">۱۵۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('vip3')">افزودن به سبد خرید</button></article>
+   <article class="product"><div class="product-art">♛</div><span class="tag">VIP سالانه</span><h3>اشتراک VIP یک‌ساله</h3><p>۳۶۵ روز دسترسی به قابلیت‌های ویژهٔ بیتو.</p><div class="price-row"><strong class="price">۴۰۰٬۰۰۰</strong><small>تومان</small></div><button class="add" onclick="addToCart('vip12')">افزودن به سبد خرید</button></article>
+  </div>
+ </section>
+
+ <section class="section" id="tickets">
+  <div class="section-head"><div><span class="section-kicker">03 · GOLDEN TICKETS</span><h2>بلیط‌های طلایی</h2><p>بلیط‌های ویژه در بخشی مستقل از بسته‌های سکه و VIP</p></div></div>
+  <div class="products ticket-products">
+   <article class="product ticket-card"><div class="product-art">🎫</div><span class="tag">GOLDEN PASS</span><h3>بلیط طلایی</h3><p>بلیط ویژهٔ بیتو با فعال‌سازی اختصاصی پس از ثبت سفارش.</p><div class="price-row"><strong class="price">۴۹٬۹۰۰</strong><small>تومان</small></div><div class="ticket-date">قیمت اصلی ثبت‌شده: ۴۹٬۹۰۰ تومان</div><button class="add" onclick="addToCart('golden')">افزودن بلیط به سبد</button></article>
+   <article class="product ticket-card"><div class="product-art">✦</div><span class="tag">SEASON 60 · FINAL DANCE</span><h3>بلیط طلایی فصل ۶۰ · رقص آخر</h3><p>بلیط ویژهٔ فصل ۶۰ با مهلت خرید محدود.</p><div class="price-row"><strong class="price">۵۲٬۹۰۰</strong><small>تومان</small></div><div class="ticket-date">مهلت خرید: ۱۴ روز از اولین بازدید این صفحه.<span class="ticket-countdown" id="seasonCountdown">در حال محاسبه مهلت…</span></div><button class="add" id="seasonTicketAdd" onclick="addToCart('season60')">افزودن بلیط به سبد</button></article>
+  </div>
+ </section>
+ <footer class="footer">BEYTO OFFICIAL STORE · نسخه 2.0<br>پس از ثبت سفارش، متن آماده را برای پشتیبانی روبیکا ارسال کن. قاب‌های پروفایل فقط از داخل بازی و با سکه خریداری می‌شوند.</footer>
 </main>
-<footer><div class="wrap foot"><span>© BEYTO — فروشگاه اینترنتی بیتو</span><span>طراحی با فونت استعداد • سازنده: امیر حسین جبارفر</span></div></footer>
-<div id="orderOverlay" class="overlay" onclick="if(event.target===this)closeOrder()"><div class="dialog">
- <button class="btn alt" style="float:left;padding:5px 10px" onclick="closeOrder()">بستن ×</button><div class="success-mark">✓</div><h2>سفارش آماده شد!</h2><p id="orderMessage">متن سفارش آمادهٔ کپی است.</p><div class="muted" style="margin:10px 0 6px">نام کاربری بیتو</div><input id="buyerUsername" placeholder="مثلاً amir123" maxlength="40" autocomplete="off">
- <div class="muted" style="margin:12px 0 6px">متن سفارش</div><textarea id="orderText" readonly></textarea><div class="dialog-actions"><button class="btn" onclick="copyOrder()">کپی متن سفارش</button><a class="btn alt" href="https://rubika.ir/amirtbpedit" target="_blank" rel="noopener">رفتن به روبیکا ↗</a></div>
- <p class="muted">پس از ارسال متن و هماهنگی و تأیید واریز، فعال‌سازی سفارش معمولاً تا ۱۵ دقیقه انجام می‌شود. اطلاعات کارت، رمز یا کد یک‌بارمصرف را در پیام ارسال نکن.</p>
-</div></div>
+
+<div class="cart-backdrop" id="cartBackdrop" onclick="closeCart()"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="سبد خرید" aria-hidden="true">
+ <div class="cart-head"><div><span class="section-kicker">YOUR ORDER</span><h2>سبد خرید تو</h2></div><button class="close" onclick="closeCart()" aria-label="بستن">×</button></div>
+ <div class="field"><label for="beytoUsername">نام کاربری بیتو <span style="color:#fda4af">*</span></label><input id="beytoUsername" placeholder="مثلاً amir_1388" autocomplete="off" maxlength="32"></div>
+ <div class="cart-items" id="cartItems"><div class="cart-empty">سبدت هنوز خالی است.<br>محصولات موردنظرت را اضافه کن.</div></div>
+ <div class="cart-bottom">
+  <div class="total-line"><span>مبلغ کل سفارش</span><strong id="cartTotal">۰ تومان</strong></div>
+  <div class="limit"><span id="limitText">سقف خرید هر سفارش: ۱٬۰۰۰٬۰۰۰ تومان</span><div class="limitbar"><i id="limitBar"></i></div></div>
+  <button class="checkout" id="checkoutBtn" onclick="checkout()" disabled>کپی سفارش و ارسال به روبیکا ↗</button>
+  <p style="margin:10px 0 0;color:#aebbd0;font-size:10px;line-height:1.9;text-align:center">با ثبت سفارش، متن آن کپی می‌شود و صفحهٔ پشتیبانی روبیکا باز خواهد شد.</p>
+ </div>
+</aside>
 <div class="toast" id="toast"></div>
+
 <script>
+'use strict';
 const PRODUCTS={
- coins25:{name:'بسته ۲۵ سکه',price:20000},coins100:{name:'بسته ۱۰۰ سکه',price:50000},coins500:{name:'بسته ۵۰۰ سکه',price:80000},
- vip1:{name:'اشتراک VIP یک‌ماهه',price:45000},vip3:{name:'اشتراک VIP سه‌ماهه',price:150000},vip12:{name:'اشتراک VIP یک‌ساله',price:400000}
+ coins25:{name:'بسته ۲۵ سکه',price:20000,kind:'سکه'},
+ coins100:{name:'بسته ۱۰۰ سکه',price:50000,kind:'سکه'},
+ coins500:{name:'بسته ۵۰۰ سکه',price:80000,kind:'سکه'},
+ vip1:{name:'اشتراک VIP یک‌ماهه',price:45000,kind:'اشتراک'},
+ vip3:{name:'اشتراک VIP سه‌ماهه',price:150000,kind:'اشتراک'},
+ vip12:{name:'اشتراک VIP یک‌ساله',price:400000,kind:'اشتراک'},
+ golden:{name:'بلیط طلایی',price:49900,kind:'بلیط طلایی'},
+ season60:{name:'بلیط طلایی فصل ۶۰ · رقص آخر',price:52900,kind:'بلیط طلایی'}
 };
-const MAX_TOTAL=1000000;let cart={};const fmt=n=>Number(n).toLocaleString('fa-IR');
-function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(window._toastTimer);window._toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
-function total(){return Object.entries(cart).reduce((sum,[id,q])=>sum+(PRODUCTS[id]?.price||0)*q,0)}
+const MAX_TOTAL=1000000;
+let cart={};
+const fa=n=>Number(n||0).toLocaleString('fa-IR');
+const total=()=>Object.entries(cart).reduce((sum,[id,q])=>sum+PRODUCTS[id].price*q,0);
+function toast(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');clearTimeout(window.__byToast);window.__byToast=setTimeout(()=>el.classList.remove('show'),2500)}
+function openCart(){document.getElementById('cartBackdrop').classList.add('show');document.getElementById('cartDrawer').classList.add('show');document.getElementById('cartDrawer').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';renderCart()}
+function closeCart(){document.getElementById('cartBackdrop').classList.remove('show');document.getElementById('cartDrawer').classList.remove('show');document.getElementById('cartDrawer').setAttribute('aria-hidden','true');document.body.style.overflow=''}
 function addToCart(id){if(!PRODUCTS[id])return;const next=total()+PRODUCTS[id].price;if(next>MAX_TOTAL){toast('سقف سبد خرید یک میلیون تومان است.');return}cart[id]=(cart[id]||0)+1;renderCart();toast('محصول به سبد خرید اضافه شد.')}
-function changeQty(id,delta){if(!cart[id])return;const next=(cart[id]+delta);if(next<=0)delete cart[id];else if(total()+delta*PRODUCTS[id].price>MAX_TOTAL){toast('سقف سبد خرید یک میلیون تومان است.');return}else cart[id]=next;renderCart()}
-function renderCart(){const box=document.getElementById('cartItems'),entries=Object.entries(cart);document.getElementById('cartCount').textContent=fmt(entries.reduce((n,[,q])=>n+q,0));if(!entries.length){box.className='cart-empty';box.textContent='هنوز محصولی انتخاب نکردی.'}else{box.className='';box.innerHTML=entries.map(([id,q])=>{const p=PRODUCTS[id];return '<div class="cart-row"><div><b>'+p.name+'</b><small>'+fmt(p.price)+' تومان × '+fmt(q)+'</small></div><div class="qty"><button onclick="changeQty(&quot;'+id+'&quot;,-1)">−</button><span>'+fmt(q)+'</span><button onclick="changeQty(&quot;'+id+'&quot;,1)">+</button></div></div>'}).join('')}const sum=total();document.getElementById('cartTotal').textContent=fmt(sum)+' تومان';document.getElementById('limitText').textContent=fmt(sum)+' از ۱٬۰۰۰٬۰۰۰ تومان';document.getElementById('limitBar').style.width=Math.min(100,sum/MAX_TOTAL*100)+'%';document.getElementById('checkoutBtn').disabled=!sum||sum>MAX_TOTAL}
-function buildOrder(){const user=document.getElementById('buyerUsername').value.trim();const id='BY-'+Date.now().toString().slice(-8);const lines=Object.entries(cart).map(([pid,q])=>'• '+PRODUCTS[pid].name+' × '+fmt(q)+' = '+fmt(PRODUCTS[pid].price*q)+' تومان');return 'سفارش فروشگاه اینترنتی بیتو\nشماره سفارش: '+id+'\nنام کاربری بیتو: '+user+'\n\nمحصولات:\n'+lines.join('\n')+'\n\nمبلغ کل: '+fmt(total())+' تومان\n\nلطفاً برای هماهنگی پرداخت و فعال‌سازی سفارش راهنمایی کنید.'}
-function checkout(){if(!total()||total()>MAX_TOTAL)return;document.getElementById('orderOverlay').classList.add('show');document.getElementById('buyerUsername').value='';document.getElementById('orderText').value='';document.getElementById('orderMessage').textContent='نام کاربری بیتو را وارد کن تا متن سفارش ساخته و کپی شود.';document.getElementById('buyerUsername').focus()}
-async function copyOrder(){const user=document.getElementById('buyerUsername').value.trim();if(!user){toast('نام کاربری بیتو را وارد کن.');return}const txt=buildOrder();document.getElementById('orderText').value=txt;try{await navigator.clipboard.writeText(txt);toast('متن سفارش کپی شد.')}catch(e){const t=document.getElementById('orderText');t.focus();t.select();document.execCommand('copy');toast('متن سفارش آمادهٔ کپی است.')}document.getElementById('orderMessage').textContent='متن سفارش کپی شد؛ حالا آن را در روبیکا ارسال کن و برای هماهنگی پرداخت اقدام کن.'}
-function closeOrder(){document.getElementById('orderOverlay').classList.remove('show')}
-renderCart();
+function changeQty(id,delta){const next=(cart[id]||0)+delta;if(next<=0)delete cart[id];else if(total()+delta*PRODUCTS[id].price>MAX_TOTAL){toast('سقف سبد خرید یک میلیون تومان است.');return}else cart[id]=next;renderCart()}
+function renderCart(){
+ const root=document.getElementById('cartItems'),entries=Object.entries(cart);
+ document.getElementById('cartCount').textContent=fa(entries.reduce((n,[,q])=>n+q,0));
+ if(!entries.length)root.innerHTML='<div class="cart-empty">سبدت هنوز خالی است.<br>محصولات موردنظرت را اضافه کن.</div>';
+ else root.innerHTML=entries.map(([id,q])=>{const p=PRODUCTS[id];return '<div class="cart-row"><div><b>'+p.name+'</b><small>'+fa(p.price)+' تومان × '+fa(q)+' · '+fa(p.price*q)+' تومان</small></div><div class="qty"><button onclick="changeQty(\\''+id+'\\',-1)">−</button><span>'+fa(q)+'</span><button onclick="changeQty(\\''+id+'\\',1)">+</button></div></div>'}).join('');
+ const sum=total();document.getElementById('cartTotal').textContent=fa(sum)+' تومان';document.getElementById('limitText').textContent=fa(sum)+' از ۱٬۰۰۰٬۰۰۰ تومان';document.getElementById('limitBar').style.width=Math.min(100,sum/MAX_TOTAL*100)+'%';document.getElementById('checkoutBtn').disabled=!entries.length;
+}
+function getSeasonWindow(){
+ const key='beyto_season60_first_seen_v1';let start=0;
+ try{start=Number(localStorage.getItem(key)||0);if(!start){start=Date.now();localStorage.setItem(key,String(start))}}catch(e){start=Date.now()}
+ const end=start+14*24*60*60*1000;return {start,end};
+}
+function renderSeasonCountdown(){
+ const el=document.getElementById('seasonCountdown'),btn=document.getElementById('seasonTicketAdd');if(!el)return;
+ const w=getSeasonWindow(),left=w.end-Date.now();
+ if(left<=0){el.textContent='مهلت خرید این بلیط به پایان رسیده است.';if(btn){btn.disabled=true;btn.textContent='مهلت خرید تمام شد'}return}
+ const days=Math.floor(left/86400000),hours=Math.floor(left%86400000/3600000),mins=Math.floor(left%3600000/60000);
+ const start=new Date(w.start).toLocaleDateString('fa-IR'),end=new Date(w.end).toLocaleDateString('fa-IR');
+ el.textContent='شروع مهلت: '+start+' · پایان مهلت: '+end+' · '+fa(days)+' روز و '+fa(hours)+' ساعت باقی‌مانده';
+}
+function orderText(orderId,user){
+ const lines=Object.entries(cart).map(([id,q])=>'• '+PRODUCTS[id].name+' × '+fa(q)+' = '+fa(PRODUCTS[id].price*q)+' تومان');
+ return 'سفارش فروشگاه اینترنتی بیتو | نسخه 2.0\\nشماره سفارش: '+orderId+'\\nنام کاربری بیتو: '+user+'\\n\\nمحصولات:\\n'+lines.join('\\n')+'\\n\\nمبلغ کل: '+fa(total())+' تومان\\n\\nلطفاً برای هماهنگی پرداخت و فعال‌سازی سفارش راهنمایی کنید. پس از تأیید خرید، ۱۵ دقیقه بعد صفحه بازی را رفرش و دوباره وارد حساب می‌شوم.';
+}
+async function checkout(){
+ const user=document.getElementById('beytoUsername').value.trim().replace(/^@/,'');
+ if(!user){toast('نام کاربری بیتو را وارد کن.');document.getElementById('beytoUsername').focus();return}
+ if(!/^[\\p{L}\\p{N}_.-]{3,32}$/u.test(user)){toast('نام کاربری بیتو معتبر نیست.');return}
+ if(!Object.keys(cart).length)return;
+ const orderId='BY-'+Date.now().toString(36).toUpperCase();
+ const text=orderText(orderId,user);
+ try{await navigator.clipboard.writeText(text);toast('متن سفارش کپی شد؛ روبیکا در حال باز شدن است.')}
+ catch(e){const area=document.createElement('textarea');area.value=text;document.body.appendChild(area);area.select();try{document.execCommand('copy')}catch(_){}area.remove();toast('متن سفارش آماده شد؛ اگر کپی نشد آن را دستی کپی کن.')}
+ const url='https://rubika.ir/amirtbpedit';const win=window.open(url,'_blank');if(win)win.opener=null;else window.location.href=url;
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});
+renderCart();renderSeasonCountdown();setInterval(renderSeasonCountdown,60000);
 </script>
 </body></html>
