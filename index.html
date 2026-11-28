@@ -121,6 +121,29 @@ body:before{opacity:.17;background-image:linear-gradient(#b7ff2810 1px,transpare
 .limited-pack:before{content:"تا ۱۵ آذر · تخفیف ویژه";font-size:10px}
 @media(max-width:700px){.limited-section{padding:15px}.limited-grid{grid-template-columns:1fr}.limited-pack .product-art{height:115px}}
 
+
+/* Roomier cart and compact coupon / prize-code controls */
+.cart-drawer{width:min(560px,100%);padding:24px;gap:12px}
+.cart-head{flex:0 0 auto}
+.cart-row{grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:16px 15px;align-items:start}
+.cart-row>div:first-child{min-width:0}
+.cart-row b{font-size:14px;line-height:2;white-space:normal;overflow-wrap:anywhere;display:block;color:#f4fce9}
+.cart-row small{display:block;margin-top:5px;line-height:1.8;white-space:normal}
+.cart-items{min-height:110px;padding:5px 3px;gap:12px}
+.cart-bottom{flex:0 0 auto}
+.coupon-box{margin:5px 0 7px;padding:9px 11px;border-radius:12px}
+.coupon-box label{font-size:10px;margin-bottom:5px}
+.coupon-controls{gap:6px}
+.coupon-controls input{padding:8px 10px;font-size:11px;border-radius:9px}
+.coupon-controls button{padding:8px 11px;font-size:10px;border-radius:9px}
+.coupon-status{font-size:9px;min-height:15px;margin-top:4px;line-height:1.7}
+.gift-convert-option{width:max-content;max-width:100%;gap:7px;margin:3px 0 7px;padding:7px 10px;border-radius:10px;font-size:10px}
+.gift-convert-option input{width:15px;height:15px}
+.field{margin:5px 0}
+.field label{font-size:11px;margin-bottom:5px}
+.field input{padding:10px 12px}
+@media(max-width:560px){.cart-drawer{padding:14px;gap:9px}.cart-row{padding:12px}.cart-row b{font-size:12px}.coupon-box{padding:8px}.gift-convert-option{font-size:9px}}
+
 </style>
 </head>
 <body>
@@ -157,16 +180,16 @@ body:before{opacity:.17;background-image:linear-gradient(#b7ff2810 1px,transpare
   <div class="limited-grid">
    <article class="product limited-pack">
     <div class="product-art">♛</div><span class="pack-ribbon">پک ویژه · تخفیف محدود</span><h3>پک قهرمان بیتو</h3>
-    <p>یک بسته پرقدرت برای شارژ حساب و استفاده بیشتر از بازی‌های بیتو؛ فقط شامل سکه و بلیت.</p>
-    <div class="pack-includes"><div><span>◈</span> ۲٬۵۰۰ سکه بیتو</div><div><span>🎟</span> ۱۰ بلیت طلایی</div></div>
+    <p>ترکیب سکه، بلیت طلایی و سه ماه اشتراک VIP برای تجربه‌ای کامل‌تر در بیتو.</p>
+    <div class="pack-includes"><div><span>◈</span> ۲٬۵۰۰ سکه بیتو</div><div><span>🎟</span> ۱۰ بلیت طلایی</div><div><span>♛</span> اشتراک VIP سه‌ماهه</div></div>
     <div class="pack-price"><span class="pack-old">۵۰۰٬۰۰۰ تومان</span><strong class="pack-new">۳۵۰٬۰۰۰ <small>تومان</small></strong></div>
     <p class="pack-rules">فقط یک‌بار برای هر حساب · خرید تکی · بدون کد تخفیف و بدون تبدیل به کد جایزه</p>
     <button class="add" onclick="addToCart('pack350')">خرید پک قهرمان</button>
    </article>
    <article class="product limited-pack epic">
     <div class="product-art">✧♛✧</div><span class="pack-ribbon">پک افسانه‌ای · ارزشمندترین پیشنهاد</span><h3>پک افسانه‌ای بیتو</h3>
-    <p>پک بزرگ‌تر و ویژه‌تر بیتو با مقدار چشمگیر سکه و بلیت طلایی بیشتر؛ بدون آیتم اضافی.</p>
-    <div class="pack-includes"><div><span>◈</span> ۴٬۵۰۰ سکه بیتو</div><div><span>🎟</span> ۲۵ بلیت طلایی</div></div>
+    <p>پک کامل و سطح بالای بیتو؛ با سکه و بلیت بیشتر به‌همراه یک سال اشتراک VIP.</p>
+    <div class="pack-includes"><div><span>◈</span> ۴٬۵۰۰ سکه بیتو</div><div><span>🎟</span> ۲۵ بلیت طلایی</div><div><span>♛</span> اشتراک VIP یک‌ساله</div></div>
     <div class="pack-price"><span class="pack-old">۸۰۰٬۰۰۰ تومان</span><strong class="pack-new">۵۵۰٬۰۰۰ <small>تومان</small></strong></div>
     <p class="pack-rules">فقط یک‌بار برای هر حساب · خرید تکی · بدون کد تخفیف و بدون تبدیل به کد جایزه</p>
     <button class="add" onclick="addToCart('pack550')">خرید پک افسانه‌ای</button>
@@ -210,8 +233,8 @@ const PRODUCTS={
  vip1:{name:'اشتراک VIP یک‌ماهه',price:45000,kind:'اشتراک'},
  vip3:{name:'اشتراک VIP سه‌ماهه',price:150000,kind:'اشتراک'},
  vip12:{name:'اشتراک VIP یک‌ساله',price:400000,kind:'اشتراک'},
- pack350:{name:'پک ویژه قهرمان بیتو (۲٬۵۰۰ سکه + ۱۰ بلیت طلایی)',price:350000,kind:'پک محدود',limited:true},
- pack550:{name:'پک افسانه‌ای بیتو (۴٬۵۰۰ سکه + ۲۵ بلیت طلایی)',price:550000,kind:'پک محدود',limited:true}
+ pack350:{name:'پک قهرمان بیتو · ۲٬۵۰۰ سکه + ۱۰ بلیت طلایی + VIP سه‌ماهه',price:350000,kind:'پک محدود',limited:true},
+ pack550:{name:'پک افسانه‌ای بیتو · ۴٬۵۰۰ سکه + ۲۵ بلیت طلایی + VIP یک‌ساله',price:550000,kind:'پک محدود',limited:true}
 };
 const MAX_TOTAL=1000000;
 let cart={};
