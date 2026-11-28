@@ -144,6 +144,41 @@ body:before{opacity:.17;background-image:linear-gradient(#b7ff2810 1px,transpare
 .field input{padding:10px 12px}
 @media(max-width:560px){.cart-drawer{padding:14px;gap:9px}.cart-row{padding:12px}.cart-row b{font-size:12px}.coupon-box{padding:8px}.gift-convert-option{font-size:9px}}
 
+
+/* Compact cart layout — keep the original drawer width */
+.cart-drawer{width:min(460px,100%);padding:16px;gap:8px}
+.cart-head{padding-bottom:9px}
+.cart-head h2{font-size:19px}
+.close{width:32px;height:32px;font-size:19px}
+.cart-items{gap:7px;padding:2px}
+.cart-empty{min-height:120px;font-size:12px}
+.cart-row{grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:10px;align-items:center}
+.cart-row b{font-size:11px;line-height:1.7}
+.cart-row small{font-size:9px;line-height:1.6}
+.qty{gap:5px}
+.qty button{width:24px;height:24px;font-size:15px}
+.qty span{font-size:10px}
+.cart-bottom{padding-top:9px}
+.total-line{margin-bottom:7px;font-size:12px}
+.total-line strong{font-size:18px}
+.field{margin:5px 0}
+.field label{font-size:10px;margin-bottom:4px}
+.field input{padding:8px 10px;font-size:11px;border-radius:10px}
+.coupon-box{margin:4px 0;padding:7px 9px;border-radius:10px}
+.coupon-box label{font-size:10px;margin-bottom:4px}
+.coupon-controls{gap:5px}
+.coupon-controls input{padding:6px 8px;font-size:10px}
+.coupon-controls button{padding:6px 9px;font-size:9px}
+.coupon-status{min-height:13px;margin-top:3px;font-size:8px;line-height:1.5}
+.gift-convert-option{gap:6px;margin:2px 0 5px;padding:5px 8px;font-size:9px}
+.gift-convert-option input{width:13px;height:13px}
+.discount-lines{margin:6px 0;padding:6px 0;gap:4px}
+.discount-lines div{font-size:10px}
+.checkout{padding:10px;font-size:11px;border-radius:11px}
+.limit{margin-top:5px;font-size:9px}
+.cart-bottom>p{font-size:9px!important;margin-top:6px!important}
+@media(max-width:560px){.cart-drawer{width:100%;padding:11px;gap:6px}.cart-row{padding:8px}.cart-row b{font-size:10px}.cart-bottom{padding-top:7px}}
+
 </style>
 </head>
 <body>
