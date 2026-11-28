@@ -32,6 +32,55 @@ main{width:min(1180px,calc(100% - 32px));margin:auto}.hero{position:relative;min
 @media(max-width:850px){.products,.vip-products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:290px}}
 @media(max-width:560px){.topbar{width:calc(100% - 20px);padding:9px 10px}.brand-mark{width:36px;height:36px}.top-actions .ghost{display:none}main{width:calc(100% - 20px)}.hero{margin-top:15px;padding:26px 20px;border-radius:23px}.hero h1{font-size:37px}.hero:after{font-size:48px;left:8%;bottom:9%}.products,.vip-products,.product{padding:17px}.product-art{height:85px}.section{margin:32px 0}.section-head{align-items:start;flex-direction:column}.cart-drawer{padding:16px}.notice{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* BLACK FRIDAY NEON THEME */
+:root{--bg:#050609;--panel:#0d1118;--panel2:#141b22;--line:#b7ff3c35;--text:#f8fff1;--muted:#b3bdad;--cyan:#b7ff28;--blue:#d4ff59;--gold:#f5ff87;--gold2:#eaffad;--green:#b7ff28;--purple:#d64dff}
+body{background:radial-gradient(ellipse at 12% 0%,#a3ff1720,transparent 34%),radial-gradient(ellipse at 88% 14%,#c026d320,transparent 32%),radial-gradient(ellipse at 50% 100%,#16a34a12,transparent 45%),#050609}
+body:before{opacity:.17;background-image:linear-gradient(#b7ff2810 1px,transparent 1px),linear-gradient(90deg,#b7ff2810 1px,transparent 1px)}
+.topbar{border-color:#b7ff2855;background:#090d0be8;box-shadow:0 0 24px #84cc1620,0 12px 35px #0008}
+.brand-mark{background:linear-gradient(145deg,#d4ff35,#16a34a);color:#101600;box-shadow:0 0 18px #a3e63588,0 0 42px #84cc1635}
+.ghost{border-color:#b7ff2850;background:#b7ff280b}
+.cart-open{background:linear-gradient(110deg,#a3e635,#22c55e);color:#081000;box-shadow:0 0 22px #84cc1666,0 8px 26px #16a34a30}
+.promo-banner{box-shadow:0 0 0 1px #b7ff2850,0 0 26px #84cc1640,0 18px 55px #000b}
+.notice{border-color:#b7ff2855;background:linear-gradient(110deg,#36531435,#a3e6350c);color:#eaffb8}
+.notice strong{color:#f2ffd2}
+.section-kicker{color:#c7ff50;text-shadow:0 0 14px #a3e63588}
+.section-head h2{text-shadow:0 0 22px #a3e63525}
+.product{border-color:#a3e63538;background:linear-gradient(145deg,#151b17,#0b100d 78%);box-shadow:0 14px 38px #0008,inset 0 1px #d9ff6b0d}
+.product:hover{border-color:#c7ff50;box-shadow:0 20px 48px #0009,0 0 26px #84cc1630}
+.product:after{background:#a3e63535}
+.product-art{border-color:#b7ff2845;background:radial-gradient(circle,#84cc1638,transparent 72%),#ffffff05;color:#c7ff50;text-shadow:0 0 20px #a3e635}
+.tag{border-color:#b7ff2850;background:#84cc1618;color:#d9ff8a}
+.add{border:1px solid #d9ff6b;background:linear-gradient(110deg,#d4ff59,#65d62e 55%,#22c55e);color:#101900;box-shadow:0 0 18px #84cc1650,0 8px 22px #0005}
+.add:hover{box-shadow:0 0 26px #a3e63599;filter:brightness(1.08)}
+.vip-products .product-art{color:#f0a5ff;background:radial-gradient(circle,#a21caf45,transparent 70%),#ffffff06;border-color:#e879f955}
+.vip-products .tag{color:#f5caff;border-color:#d946ef66;background:#86198b30}
+.vip-products .add{background:linear-gradient(110deg,#f0abfc,#d946ef,#a855f7);color:#210629;box-shadow:0 0 20px #d946ef55}
+.ticket-card .product-art{color:#f5ff87;border-color:#eaff6b77;background:radial-gradient(circle,#a3e63540,transparent 70%),#ffffff06;text-shadow:0 0 24px #d9ff42}
+.ticket-card .tag{color:#f1ffad;border-color:#d9ff6b66;background:#84cc162b}
+.ticket-card .add{color:#211700;background:linear-gradient(110deg,#fff69a,#facc15,#eab308);box-shadow:0 0 20px #facc1555}
+.footer{border-color:#b7ff282e}
+.cart-backdrop{background:#020503d9}
+.cart-drawer{background:radial-gradient(ellipse at 80% 0%,#36531445,transparent 42%),linear-gradient(160deg,#111a12,#070a08 70%);border-left:1px solid #b7ff2866;box-shadow:-20px 0 75px #000b,0 0 35px #84cc1620}
+.cart-head{border-color:#b7ff2833}
+.close{border-color:#b7ff2844;background:#a3e6350c}
+.cart-row{border-color:#b7ff2835;background:#b7ff2808}
+.qty button{border-color:#b7ff2866;background:#84cc1620;color:#eaffad}
+.field input{border-color:#b7ff2840;background:#050906}
+.field input:focus{border-color:#c7ff50;box-shadow:0 0 0 3px #a3e63522,0 0 16px #a3e63525}
+.checkout{background:linear-gradient(100deg,#d4ff59,#84cc16 55%,#22c55e);color:#0d1700;box-shadow:0 0 24px #84cc1655}
+.limitbar{background:#ffffff16}.limitbar i{background:linear-gradient(90deg,#d4ff59,#22c55e);box-shadow:0 0 12px #a3e635}
+.coupon-box{border-color:#c7ff5077;background:radial-gradient(ellipse at 0 0,#a3e6351d,transparent 65%),linear-gradient(120deg,#14200c,#09110d);box-shadow:0 0 22px #84cc1620,inset 0 0 20px #a3e63508}
+.coupon-box label{color:#e4ff9d}
+.coupon-controls input{border-color:#b7ff2866;background:#050906;box-shadow:inset 0 0 12px #84cc1610}
+.coupon-controls input:focus{border-color:#d4ff59;box-shadow:0 0 0 3px #a3e63520,0 0 16px #a3e63525}
+.coupon-controls button{background:linear-gradient(110deg,#d4ff59,#22c55e);color:#0b1600;box-shadow:0 0 18px #84cc1655}
+.coupon-status{color:#d9ff8a}
+.gift-convert-option{border-color:#b7ff2866;background:#84cc1615;color:#e3ff9a}
+.discount-lines .discount-value,.total-line.final-total strong{color:#c7ff50;text-shadow:0 0 12px #84cc1655}
+.toast{border-color:#b7ff2877;background:#101a0e;box-shadow:0 0 24px #84cc1633,0 12px 40px #0009}
+@media(prefers-reduced-motion:no-preference){.product,.add,.cart-open,.checkout{transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}.cart-open:hover,.checkout:hover{filter:brightness(1.12);box-shadow:0 0 28px #a3e63588}.brand-mark{animation:neonPulse 3.4s ease-in-out infinite}@keyframes neonPulse{50%{box-shadow:0 0 30px #a3e635aa,0 0 55px #22c55e45}}}
+
 </style>
 </head>
 <body>
