@@ -143,7 +143,8 @@ function renderCart(){
 }
 function orderText(orderId,user){
  const lines=Object.entries(cart).map(([id,q])=>'• '+PRODUCTS[id].name+' × '+fa(q)+' = '+fa(PRODUCTS[id].price*q)+' تومان');
- return 'سفارش فروشگاه اینترنتی بیتو\nشماره سفارش: '+orderId+'\nنام کاربری بیتو: '+user+'\n\nمحصولات:\n'+lines.join('\n')+'\n\nمبلغ کل: '+fa(total())+' تومان\n\nلطفاً برای هماهنگی پرداخت و فعال‌سازی سفارش راهنمایی کنید. پس از تأیید خرید، ۱۵ دقیقه بعد صفحه بازی را رفرش و دوباره وارد حساب می‌شوم.';
+ const sum=total(),off=discountAmount(),payable=Math.max(0,sum-off);
+ return 'سفارش فروشگاه اینترنتی بیتو\\nشماره سفارش: '+orderId+'\\nنام کاربری بیتو: '+user+'\\n\\nمحصولات:\\n'+lines.join('\\n')+'\\n\\nجمع سبد خرید: '+fa(sum)+' تومان'+(off?'\\nکد تخفیف: '+COUPON_CODE+' (۴۰٪ روی کل سبد)\\nمبلغ تخفیف: '+fa(off)+' تومان':'')+'\\nمبلغ نهایی: '+fa(payable)+' تومان\\n\\nلطفاً برای هماهنگی پرداخت و فعال‌سازی سفارش راهنمایی کنید. پس از تأیید خرید، ۱۵ دقیقه بعد صفحه بازی را رفرش و دوباره وارد حساب می‌شوم.';
 }
 async function checkout(){
  const user=document.getElementById('beytoUsername').value.trim().replace(/^@/,'');
