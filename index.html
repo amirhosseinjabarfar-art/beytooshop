@@ -153,20 +153,20 @@ body:before{opacity:.17;background-image:linear-gradient(#b7ff2810 1px,transpare
 
 
  <section class="section limited-section" id="limited-packs">
-  <div class="section-head"><div><span class="section-kicker">LIMITED · BLACK FRIDAY</span><h2>پک‌های ویژه بلک فرایدی</h2><p>فقط تا پایان ۱۵ آذر؛ تعداد خرید هر پک برای هر حساب محدود به یک‌بار است.</p></div></div>
+  <div class="section-head"><div><span class="section-kicker">LIMITED · BLACK FRIDAY</span><h2>پک‌های ویژه بلک فرایدی</h2><p>فقط تا پایان ۱۵ آذر؛ هر پک فقط یک‌بار برای هر حساب و فقط به‌صورت خرید تکی قابل سفارش است.</p></div></div>
   <div class="limited-grid">
    <article class="product limited-pack">
     <div class="product-art">♛</div><span class="pack-ribbon">پک ویژه · تخفیف محدود</span><h3>پک قهرمان بیتو</h3>
-    <p>یک شروع قدرتمند با سکه و دسترسی VIP برای تجربه کامل‌تر بیتو.</p>
-    <div class="pack-includes"><div><span>✦</span> ۲٬۰۰۰ سکه بیتو</div><div><span>✦</span> اشتراک VIP سه‌ماهه</div><div><span>✦</span> ۲ قاب ویژه پروفایل</div><div><span>✦</span> نشان اختصاصی قهرمان</div></div>
+    <p>یک بسته پرقدرت برای شارژ حساب و استفاده بیشتر از بازی‌های بیتو؛ فقط شامل سکه و بلیت.</p>
+    <div class="pack-includes"><div><span>◈</span> ۲٬۵۰۰ سکه بیتو</div><div><span>🎟</span> ۱۰ بلیت طلایی</div></div>
     <div class="pack-price"><span class="pack-old">۵۰۰٬۰۰۰ تومان</span><strong class="pack-new">۳۵۰٬۰۰۰ <small>تومان</small></strong></div>
     <p class="pack-rules">فقط یک‌بار برای هر حساب · خرید تکی · بدون کد تخفیف و بدون تبدیل به کد جایزه</p>
     <button class="add" onclick="addToCart('pack350')">خرید پک قهرمان</button>
    </article>
    <article class="product limited-pack epic">
     <div class="product-art">✧♛✧</div><span class="pack-ribbon">پک افسانه‌ای · ارزشمندترین پیشنهاد</span><h3>پک افسانه‌ای بیتو</h3>
-    <p>بسته‌ای کامل‌تر با موجودی سکه بیشتر، VIP طولانی‌تر و آیتم‌های اختصاصی.</p>
-    <div class="pack-includes"><div><span>✦</span> ۵٬۰۰۰ سکه بیتو</div><div><span>✦</span> اشتراک VIP شش‌ماهه</div><div><span>✦</span> ۵ قاب ویژه پروفایل</div><div><span>✦</span> ۳ بلیت طلایی ویژه</div><div><span>✦</span> نشان اختصاصی افسانه‌ای</div></div>
+    <p>پک بزرگ‌تر و ویژه‌تر بیتو با مقدار چشمگیر سکه و بلیت طلایی بیشتر؛ بدون آیتم اضافی.</p>
+    <div class="pack-includes"><div><span>◈</span> ۴٬۵۰۰ سکه بیتو</div><div><span>🎟</span> ۲۵ بلیت طلایی</div></div>
     <div class="pack-price"><span class="pack-old">۸۰۰٬۰۰۰ تومان</span><strong class="pack-new">۵۵۰٬۰۰۰ <small>تومان</small></strong></div>
     <p class="pack-rules">فقط یک‌بار برای هر حساب · خرید تکی · بدون کد تخفیف و بدون تبدیل به کد جایزه</p>
     <button class="add" onclick="addToCart('pack550')">خرید پک افسانه‌ای</button>
@@ -210,8 +210,8 @@ const PRODUCTS={
  vip1:{name:'اشتراک VIP یک‌ماهه',price:45000,kind:'اشتراک'},
  vip3:{name:'اشتراک VIP سه‌ماهه',price:150000,kind:'اشتراک'},
  vip12:{name:'اشتراک VIP یک‌ساله',price:400000,kind:'اشتراک'},
- pack350:{name:'پک ویژه قهرمان بیتو (۲٬۰۰۰ سکه + VIP سه‌ماهه + ۲ قاب + نشان اختصاصی)',price:350000,kind:'پک محدود',limited:true},
- pack550:{name:'پک افسانه‌ای بیتو (۵٬۰۰۰ سکه + VIP شش‌ماهه + ۵ قاب + ۳ بلیت طلایی + نشان اختصاصی)',price:550000,kind:'پک محدود',limited:true}
+ pack350:{name:'پک ویژه قهرمان بیتو (۲٬۵۰۰ سکه + ۱۰ بلیت طلایی)',price:350000,kind:'پک محدود',limited:true},
+ pack550:{name:'پک افسانه‌ای بیتو (۴٬۵۰۰ سکه + ۲۵ بلیت طلایی)',price:550000,kind:'پک محدود',limited:true}
 };
 const MAX_TOTAL=1000000;
 let cart={};
@@ -238,7 +238,7 @@ function toast(message){const el=document.getElementById('toast');el.textContent
 function openCart(){document.getElementById('cartBackdrop').classList.add('show');document.getElementById('cartDrawer').classList.add('show');document.getElementById('cartDrawer').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';renderCart()}
 function closeCart(){document.getElementById('cartBackdrop').classList.remove('show');document.getElementById('cartDrawer').classList.remove('show');document.getElementById('cartDrawer').setAttribute('aria-hidden','true');document.body.style.overflow=''}
 function addToCart(id){if(!PRODUCTS[id])return;const p=PRODUCTS[id];
- if(p.limited){if(Object.keys(cart).length){toast('پک ویژه باید به‌تنهایی و بدون محصول دیگر خریداری شود.');return}const u=document.getElementById('beytoUsername').value.trim().replace(/^@/,'').toLowerCase();if(u&&localStorage.getItem('beyto_'+id+'_'+u)==='1'){toast('این پک قبلاً برای این نام کاربری ثبت شده است.');return}cart[id]=1;couponApplied=false;document.getElementById('couponCode').value='';document.getElementById('couponStatus').textContent='این پک تخفیف اختصاصی دارد و کد بلک فرایدی روی آن اعمال نمی‌شود.';document.getElementById('convertToGiftCode').checked=false;document.getElementById('convertToGiftCode').disabled=true;renderCart();openCart();toast('پک محدود به‌صورت تکی به سبد اضافه شد.');return}
+ if(p.limited){if(Date.now()>COUPON_END.getTime()){toast('مهلت خرید پک‌های ویژه به پایان رسیده است.');return}if(Object.keys(cart).length){toast('پک ویژه باید به‌تنهایی و بدون محصول دیگر خریداری شود.');return}const u=document.getElementById('beytoUsername').value.trim().replace(/^@/,'').toLowerCase();if(u&&localStorage.getItem('beyto_'+id+'_'+u)==='1'){toast('این پک قبلاً برای این نام کاربری ثبت شده است.');return}cart[id]=1;couponApplied=false;document.getElementById('couponCode').value='';document.getElementById('couponStatus').textContent='تخفیف اختصاصی این پک از قبل محاسبه شده؛ کد بلک‌فرایدی قابل استفاده نیست.';document.getElementById('convertToGiftCode').checked=false;document.getElementById('convertToGiftCode').disabled=true;renderCart();openCart();toast('پک محدود به‌صورت تکی به سبد اضافه شد.');return}
  if(hasLimitedPack()){toast('پک ویژه را نمی‌توان همراه محصول دیگری خرید.');return}
  const next=total()+PRODUCTS[id].price;if(next>MAX_TOTAL){toast('سقف سبد خرید یک میلیون تومان است.');return}cart[id]=(cart[id]||0)+1;renderCart();toast('محصول به سبد خرید اضافه شد.')}
 function changeQty(id,delta){if(PRODUCTS[id]?.limited){if(delta<0){delete cart[id];couponApplied=false;renderCart();toast('پک از سبد خرید حذف شد.')}else toast('هر پک ویژه فقط یک عدد قابل خرید است.');return}const next=(cart[id]||0)+delta;if(next<=0)delete cart[id];else if(total()+delta*PRODUCTS[id].price>MAX_TOTAL){toast('سقف سبد خرید یک میلیون تومان است.');return}else cart[id]=next;renderCart()}
@@ -272,6 +272,7 @@ async function checkout(){
  if(!user){toast('نام کاربری بیتو را وارد کن.');document.getElementById('beytoUsername').focus();return}
  if(!/^[\p{L}\p{N}_.-]{3,32}$/u.test(user)){toast('نام کاربری بیتو معتبر نیست.');return}
  if(!Object.keys(cart).length)return;
+ if(hasLimitedPack()&&Date.now()>COUPON_END.getTime()){toast('مهلت خرید پک‌های ویژه به پایان رسیده است.');return}
  if(hasLimitedPack()&&Object.keys(cart).length!==1){toast('پک ویژه باید به‌تنهایی خریداری شود.');return}
  if(hasLimitedPack()&&localStorage.getItem('beyto_'+Object.keys(cart)[0]+'_'+user.toLowerCase())==='1'){toast('این پک قبلاً برای این نام کاربری ثبت شده است.');return}
  if(couponApplied&&!couponIsValid()){couponApplied=false;document.getElementById('couponStatus').textContent='مهلت استفاده از این کد به پایان رسیده است.';renderCart()}
