@@ -111,7 +111,7 @@ function renderCart(){
  const root=document.getElementById('cartItems'),entries=Object.entries(cart);
  document.getElementById('cartCount').textContent=fa(entries.reduce((n,[,q])=>n+q,0));
  if(!entries.length)root.innerHTML='<div class="cart-empty">سبدت هنوز خالی است.<br>محصولات موردنظرت را اضافه کن.</div>';
- else root.innerHTML=entries.map(([id,q])=>{const p=PRODUCTS[id];return '<div class="cart-row"><div><b>'+p.name+'</b><small>'+fa(p.price)+' تومان × '+fa(q)+' · '+fa(p.price*q)+' تومان</small></div><div class="qty"><button onclick="changeQty(\\''+id+'\\',-1)">−</button><span>'+fa(q)+'</span><button onclick="changeQty(\\''+id+'\\',1)">+</button></div></div>'}).join('');
+ else root.innerHTML=entries.map(([id,q])=>{const p=PRODUCTS[id];return '<div class="cart-row"><div><b>'+p.name+'</b><small>'+fa(p.price)+' تومان × '+fa(q)+' · '+fa(p.price*q)+' تومان</small></div><div class="qty"><button onclick="changeQty(\''+id+'\',-1)">−</button><span>'+fa(q)+'</span><button onclick="changeQty(\''+id+'\',1)">+</button></div></div>'}).join('');
  const sum=total();document.getElementById('cartTotal').textContent=fa(sum)+' تومان';document.getElementById('limitText').textContent=fa(sum)+' از ۱٬۰۰۰٬۰۰۰ تومان';document.getElementById('limitBar').style.width=Math.min(100,sum/MAX_TOTAL*100)+'%';document.getElementById('checkoutBtn').disabled=!entries.length;
 }
 function getSeasonWindow(){
@@ -129,12 +129,12 @@ function renderSeasonCountdown(){
 }
 function orderText(orderId,user){
  const lines=Object.entries(cart).map(([id,q])=>'• '+PRODUCTS[id].name+' × '+fa(q)+' = '+fa(PRODUCTS[id].price*q)+' تومان');
- return 'سفارش فروشگاه اینترنتی بیتو | نسخه 2.0\\nشماره سفارش: '+orderId+'\\nنام کاربری بیتو: '+user+'\\n\\nمحصولات:\\n'+lines.join('\\n')+'\\n\\nمبلغ کل: '+fa(total())+' تومان\\n\\nلطفاً برای هماهنگی پرداخت و فعال‌سازی سفارش راهنمایی کنید. پس از تأیید خرید، ۱۵ دقیقه بعد صفحه بازی را رفرش و دوباره وارد حساب می‌شوم.';
+ return 'سفارش فروشگاه اینترنتی بیتو | نسخه 2.0\nشماره سفارش: '+orderId+'\nنام کاربری بیتو: '+user+'\n\nمحصولات:\n'+lines.join('\n')+'\n\nمبلغ کل: '+fa(total())+' تومان\n\nلطفاً برای هماهنگی پرداخت و فعال‌سازی سفارش راهنمایی کنید. پس از تأیید خرید، ۱۵ دقیقه بعد صفحه بازی را رفرش و دوباره وارد حساب می‌شوم.';
 }
 async function checkout(){
  const user=document.getElementById('beytoUsername').value.trim().replace(/^@/,'');
  if(!user){toast('نام کاربری بیتو را وارد کن.');document.getElementById('beytoUsername').focus();return}
- if(!/^[\\p{L}\\p{N}_.-]{3,32}$/u.test(user)){toast('نام کاربری بیتو معتبر نیست.');return}
+ if(!/^[\p{L}\p{N}_.-]{3,32}$/u.test(user)){toast('نام کاربری بیتو معتبر نیست.');return}
  if(!Object.keys(cart).length)return;
  const orderId='BY-'+Date.now().toString(36).toUpperCase();
  const text=orderText(orderId,user);
