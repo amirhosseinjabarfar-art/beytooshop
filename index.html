@@ -88,6 +88,68 @@ nav{display:flex;gap:5px;flex-wrap:wrap;justify-content:center}nav button,.navbt
 @media(max-width:560px){.hero{width:100vw;height:min(78svh,620px);min-height:360px;margin-bottom:35px}.purchase-history-panel{padding:15px;border-radius:20px}.purchase-section-heading h3{font-size:19px}.purchase-card{padding:14px}.purchase-order-icon{width:37px;height:37px}.purchase-status{font-size:8px;padding:5px 7px}.wallet-showcase{padding:21px}.wallet-showcase>strong{font-size:32px}}
 @media(prefers-reduced-motion:reduce){.purchase-card,.wallet-activity{animation:none!important;transition:none!important}}
 
+
+/* Final layout cleanup: clear RTL alignment and readable text */
+html{direction:rtl;scroll-behavior:smooth}
+body{direction:rtl;text-align:right;line-height:1.9}
+.top{direction:rtl;justify-content:space-between;align-items:center}
+.brand{flex-shrink:0;white-space:nowrap}
+#nav{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap}
+#nav button{white-space:nowrap;line-height:1.7}
+.topright{display:flex;align-items:center;justify-content:flex-end;flex-shrink:0}
+.page{direction:rtl;text-align:right}
+.section{width:100%;margin:42px 0}
+.head{align-items:flex-end;text-align:right}
+.head>div{min-width:0}
+.head h2,.head p,.category-title,.card h3,.card p,.note,.news-card,.download-panel,.empty{text-align:right}
+.category-title{justify-content:flex-start}
+.grid{align-items:stretch}
+.card{min-width:0;text-align:right}
+.card h3{line-height:1.8;overflow-wrap:anywhere}
+.card p{line-height:2.1;overflow-wrap:anywhere}
+.price{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.note{max-width:100%;margin:0 auto 24px;line-height:2.15;overflow-wrap:anywhere}
+.news-card{align-items:center}
+.news-card h3,.news-card p{line-height:2.1}
+.promo-wrap{min-width:0}
+.promo{display:block;width:100%;height:auto;object-fit:contain}
+.download-panel{text-align:right}
+.platforms{align-items:stretch}
+.platform{text-align:center}
+#page-account .section,#page-account .head{text-align:right}
+#accountContent{width:100%;min-width:0}
+.account-layout>*{min-width:0}
+.purchase-section-heading{text-align:right}
+.purchase-order-meta{text-align:right}
+.purchase-card-bottom{direction:rtl}
+.wallet-activity{direction:rtl}
+.wallet-activity-info{text-align:right}
+.overlay .modal{direction:rtl;text-align:right}
+.overlay .modal h2,.overlay .modal p,.overlay .field label,.overlay .status{text-align:right}
+.overlay input{direction:rtl;text-align:right}
+#cartItems,.history{text-align:right;direction:rtl}
+@media(max-width:850px){
+ .top{justify-content:center;gap:10px}
+ #nav{order:3;width:100%;justify-content:center}
+ .topright{margin-inline-start:auto}
+ .section{margin:32px 0}
+}
+@media(max-width:560px){
+ .top{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-between}
+ .brand{order:1}
+ .topright{order:2;margin-inline-start:auto}
+ #nav{order:3;flex:0 0 100%;gap:3px}
+ #nav button{flex:1;padding:8px 5px;font-size:10px}
+ .head{align-items:flex-start}
+ .note{font-size:12px;padding:12px 14px}
+ .section{margin:28px 0}
+ .card{padding:15px}
+ .card h3{font-size:15px}
+ .card p{font-size:11px}
+ .news-card{padding:13px}
+ .purchase-section-heading{align-items:flex-start}
+}
+
 </style></head>
 <body>
 <header class="top">
@@ -120,7 +182,7 @@ nav{display:flex;gap:5px;flex-wrap:wrap;justify-content:center}nav button,.navbt
 <section class="page" id="page-download"><div class="section"><div class="download-panel"><span class="eyebrow">PLAY BEYTO</span><h2>بیتو را تجربه کن</h2><p>در حال حاضر می‌توانی از نسخه وب در آیفون، اندروید و کامپیوتر استفاده کنی. فایل نصب مستقیم اندروید به‌زودی در همین صفحه قرار می‌گیرد.</p><div class="platforms"><div class="platform"><div class="art"></div><b>آیفون و آیپد</b><p>نسخه وب سازگار با Safari</p><a class="primary" href="https://amirhosseinjabarfar-art.github.io/sheersho/" target="_blank" rel="noopener">ورود به نسخه وب</a></div><div class="platform"><div class="art">▣</div><b>اندروید</b><p>فعلاً از نسخه وب استفاده کن؛ فایل APK به‌زودی</p><span class="tag">APK · به‌زودی</span><br><a class="soft" style="display:inline-block;margin-top:9px" href="https://amirhosseinjabarfar-art.github.io/sheersho/" target="_blank" rel="noopener">اجرای نسخه وب</a></div><div class="platform"><div class="art">⌘</div><b>کامپیوتر</b><p>نسخه وب برای نمایشگرهای بزرگ</p><a class="primary" href="https://amirhosseinjabarfar-art.github.io/sheersho/" target="_blank" rel="noopener">ورود به نسخه وب</a></div></div></div></div></section>
 <section class="page" id="page-account"><div class="section"><div class="head"><div><span class="kicker">MY BEYTO ACCOUNT</span><h2>حساب کاربری و تاریخچه خرید</h2><p id="accountSub">برای مشاهده کیف پول و خریدها وارد شو.</p></div><button class="soft" id="logoutBtn" onclick="logout()" style="display:none">خروج از حساب</button></div><div id="accountContent"><div class="empty"><strong>هنوز وارد حساب نشده‌ای</strong>با همان نام کاربری و رمز عبور بازی بیتو وارد شو.</div></div></div></section>
 </main>
-<footer class="wrap footer">تولید شده توسط امیر حسین جبارفر</footer>
+
 <button class="primary cartbar" onclick="openCart()">سبد خرید <span id="cartCount">۰</span></button>
 <div class="overlay" id="authOverlay"><div class="modal"><div style="display:flex;justify-content:space-between;align-items:center"><h2 id="authTitle">ورود به حساب بیتو</h2><button class="soft" onclick="closeOverlay('authOverlay')">×</button></div><p>همان حسابی که در بازی بیتو داری؛ اطلاعاتت فقط به همان شناسه کاربری متصل می‌شود.</p><div class="field"><label>نام کاربری بیتو</label><input id="authUsername" autocomplete="username" placeholder="نام کاربری انگلیسی"></div><div class="field" id="displayNameField" style="display:none"></div><div class="field"><label>رمز عبور</label><input id="authPassword" type="password" autocomplete="current-password" placeholder="رمز عبور حساب بیتو"></div><div class="status" id="authStatus"></div><button class="primary" id="authSubmit" style="width:100%" onclick="submitAuth()">ورود به حساب</button><button class="soft" id="authSwitch" onclick="toggleAuthMode()" style="display:none">ساخت حساب</button></div></div>
 <div class="overlay" id="cartOverlay"><div class="modal"><div style="display:flex;justify-content:space-between;align-items:center"><h2>سبد خرید</h2><button class="soft" onclick="closeOverlay('cartOverlay')">×</button></div><div id="cartItems" class="history"></div><div class="field coupon-field"><label>کد تخفیف</label><div class="rowbtn"><input id="coupon" placeholder="کد تخفیف" dir="ltr" autocomplete="off"><button class="soft" onclick="applyCoupon()">اعمال</button></div><div class="status" id="couponStatus"></div></div><div id="cartTotal" style="font-weight:900;font-size:19px;margin:10px 0"></div><button class="primary" style="width:100%" onclick="checkout()">پرداخت از کیف پول خرید</button><div class="status" id="checkoutStatus"></div></div></div>
