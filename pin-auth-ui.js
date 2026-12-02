@@ -84,5 +84,15 @@ if(isShop){
  window.submitAuth=async function(){const b=$('authSubmit');b.disabled=true;try{const username=$('authUsername').value.trim().toLowerCase().replace(/^@/,'');const pin=input.value;if(!/^[a-z0-9_.-]{3,24}$/.test(username))throw Error('نام کاربری معتبر نیست.');if(!/^\d{4}$/.test(pin))throw Error('کد باید دقیقاً ۴ رقم باشد.');$('authStatus').textContent='در حال بررسی کد اختصاصی...';const d=await request('login',{username,pin});access=d.session.access_token;refresh=d.session.refresh_token;user=d.user;localStorage.setItem(TOK,access);localStorage.setItem(REF,refresh);await loadAccount();closeOverlay('authOverlay');toast('ورود موفق بود؛ فروشگاه به حساب بیتو متصل شد.');$('authButton').textContent='حساب من';await renderAccount()}catch(e){$('authStatus').textContent=e.message||'ورود انجام نشد.'}finally{b.disabled=false}};
  const oldSync=window.syncAuthMode;window.syncAuthMode=function(){oldSync?.();field.querySelector('label').textContent='کد اختصاصی ۴ رقمی';input.type='hidden';boxes.wrap.style.display='flex';note.textContent='همان کد اختصاصی حساب بازی بیتو را وارد کن.'};
  const oldAccount=window.renderAccount;window.renderAccount=async function(){await oldAccount?.();if(user&&access)addCodeCard($('accountContent'),access,'light')};
+ // ورود مرحله‌ای فروشگاه: نام کاربری در مرحله اول و PIN در مرحله دوم
+ const shopUsernameField=$('authUsername').closest('.field');
+ const shopNext=document.createElement('button');shopNext.type='button';shopNext.className='btn';shopNext.textContent='ادامه ← واردکردن کد';shopNext.style.cssText='width:100%;margin:8px 0';
+ const shopBack=document.createElement('button');shopBack.type='button';shopBack.className='ghost';shopBack.textContent='تغییر نام کاربری';shopBack.style.cssText='display:block;margin:8px auto;color:#2458e8';
+ shopUsernameField.insertAdjacentElement('afterend',shopNext);field.insertAdjacentElement('afterend',shopBack);
+ function resetShopStep(){shopUsernameField.style.display='';$('authUsername').disabled=false;field.style.display='none';$('authSubmit').style.display='none';shopNext.style.display='block';shopBack.style.display='none'}
+ shopNext.onclick=()=>{const name=$('authUsername').value.trim().replace(/^@/,'').toLowerCase();if(!/^[a-z0-9_.-]{3,24}$/.test(name)){ $('authStatus').textContent='ابتدا نام کاربری معتبر را وارد کن.';$('authUsername').focus();return}$('authUsername').value=name;$('authUsername').disabled=true;shopNext.style.display='none';field.style.display='';$('authSubmit').style.display='';shopBack.style.display='block';boxes.wrap.children[0]?.focus()};
+ shopBack.onclick=()=>{boxes.clear();$('authUsername').disabled=false;field.style.display='none';$('authSubmit').style.display='none';shopNext.style.display='block';shopBack.style.display='none';$('authUsername').focus()};
+ resetShopStep();
+
 }
 })();
