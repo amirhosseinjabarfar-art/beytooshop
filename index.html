@@ -61,7 +61,7 @@ nav{display:flex;gap:4px}nav button{background:transparent;border:0;padding:10px
 #limitedCategory .limited .tag{background:#1b6b2c;color:#eaffdf}
 #limitedCategory .limited .add{background:var(--orange);color:#fff;border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
 @media(max-width:760px){.limited-offer{grid-template-columns:1fr;gap:10px;padding:20px 14px}.limited-offer-image{order:-1}.limited-offer-image img{max-height:240px}.limited-offer h2{font-size:clamp(36px,10vw,54px)}.limited-countdown>div{min-width:64px;padding:9px 6px}.limited-countdown b{font-size:29px}}
-</style><body>
+</style></head><body>
 <header class="top">
  <a class="brand" href="#" onclick="showPage('home');return false"><span class="brandmark">ب</span><span>بیتو <small>PLAY THE WORDS</small></span></a>
  <nav id="nav"><button class="active" data-page="home" onclick="showPage('home')">خانه</button><button data-page="news" onclick="showPage('news')">مجله</button><button data-page="events" onclick="showPage('events')">رویدادها</button><button data-page="download" onclick="showPage('download')">دریافت بازی</button></nav>
@@ -187,4 +187,34 @@ $('authPassword').addEventListener('keydown',e=>{if(e.key==='Enter')submitAuth()
 @media(max-width:760px){.news-list{grid-template-columns:1fr}.event-feature{grid-template-columns:1fr}.event-feature-art{order:-1}.beyto-portraits{margin-bottom:22px;padding:8px}}
 .download-action.android{opacity:1;cursor:pointer;border-style:solid}.download-action.android:hover{border-color:var(--blue);box-shadow:7px 7px 0 var(--ink)}
 </style>
+
+<style id="beyto-visibility-recovery">
+/* Keep the shop's initial page visible even if an older cached script fails. */
+#page-home.page.active{display:block!important;visibility:visible!important;opacity:1!important}
+.page.active{visibility:visible!important}
+</style>
+<script id="beyto-navigation-recovery">
+(function(){
+  function activatePage(name){
+    var pages=document.querySelectorAll('main.shell > .page');
+    var target=document.getElementById('page-'+name);
+    if(!target){target=document.getElementById('page-home');name='home';}
+    pages.forEach(function(page){page.classList.toggle('active',page===target);});
+    document.querySelectorAll('#nav button[data-page]').forEach(function(button){
+      button.classList.toggle('active',button.getAttribute('data-page')===name);
+    });
+    window.scrollTo(0,0);
+  }
+  window.showPage=activatePage;
+  document.addEventListener('DOMContentLoaded',function(){
+    var pages=document.querySelectorAll('main.shell > .page');
+    if(!document.querySelector('main.shell > .page.active')) activatePage('home');
+    document.querySelectorAll('#nav button[data-page]').forEach(function(button){
+      button.addEventListener('click',function(){activatePage(button.getAttribute('data-page'));});
+    });
+  });
+  var pages=document.querySelectorAll('main.shell > .page');
+  if(pages.length && !document.querySelector('main.shell > .page.active')) activatePage('home');
+})();
+</script>
 </body></html>
